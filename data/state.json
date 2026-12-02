@@ -450,7 +450,7 @@
         "y": "37.26323186932701"
       },
       "area": "수원 인계동",
-      "hits": 6,
+      "hits": 7,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -517,7 +517,7 @@
         "y": "37.52079398220432"
       },
       "area": "여의도",
-      "hits": 27,
+      "hits": 28,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -632,7 +632,7 @@
         "y": "37.5208678011866"
       },
       "area": "여의도",
-      "hits": 22,
+      "hits": 23,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -1385,7 +1385,7 @@
         "y": "37.413491083075876"
       },
       "area": "야탑역",
-      "hits": 15,
+      "hits": 12,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -1440,7 +1440,7 @@
         "y": "37.370196223560214"
       },
       "area": "정자동",
-      "hits": 15,
+      "hits": 12,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -1821,7 +1821,7 @@
         "y": "37.2635652386993"
       },
       "area": "수원 인계동",
-      "hits": 13,
+      "hits": 15,
       "localHint": false,
       "firstSeen": "2026-11-28",
       "result": {
@@ -1840,7 +1840,7 @@
           "paidMentions": 0,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-28"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
           {
@@ -1891,7 +1891,7 @@
           "단체"
         ]
       },
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-03",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-11-28",
@@ -1974,7 +1974,7 @@
         "y": "37.275965012955"
       },
       "area": "수원 인계동",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -2305,7 +2305,7 @@
         "y": "37.252318291387965"
       },
       "area": "영통",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -2896,7 +2896,7 @@
         "y": "37.37032446316103"
       },
       "area": "정자동",
-      "hits": 3,
+      "hits": 4,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -3582,7 +3582,7 @@
         "y": "37.5624418410252"
       },
       "area": "을지로",
-      "hits": 4,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -3670,7 +3670,7 @@
         "y": "37.58251245001442"
       },
       "area": "종로",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -4147,7 +4147,7 @@
         "y": "37.546946347719306"
       },
       "area": "성수동",
-      "hits": 27,
+      "hits": 25,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -4498,7 +4498,7 @@
         "y": "37.3485647708257"
       },
       "area": "미금역",
-      "hits": 15,
+      "hits": 12,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -5055,7 +5055,7 @@
         "y": "37.5843396650249"
       },
       "area": "종로",
-      "hits": 4,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -5510,7 +5510,7 @@
         "y": "37.54946570812747"
       },
       "area": "합정",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -5532,7 +5532,7 @@
           "paidMentions": 0,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-26"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
           {
@@ -5582,10 +5582,10 @@
           "데이트"
         ]
       },
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-03",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-03",
         "signals": []
       }
     },
@@ -5745,7 +5745,7 @@
         "y": "37.4014597360053"
       },
       "area": "서판교",
-      "hits": 5,
+      "hits": 8,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -6032,7 +6032,7 @@
         "y": "37.5523564337032"
       },
       "area": "합정",
-      "hits": 0,
+      "hits": 1,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -6831,7 +6831,7 @@
         "y": "37.50090395220187"
       },
       "area": "강남역",
-      "hits": 2,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -6958,7 +6958,7 @@
         "y": "37.38549154356103"
       },
       "area": "서현역",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -7498,7 +7498,7 @@
         "y": "37.2680139488386"
       },
       "area": "수원역",
-      "hits": 6,
+      "hits": 7,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -7596,7 +7596,7 @@
         "y": "37.553702008954"
       },
       "area": "합정",
-      "hits": 52,
+      "hits": 56,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -8089,7 +8089,7 @@
         "y": "37.37896314969401"
       },
       "area": "수내역",
-      "hits": 33,
+      "hits": 34,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -8242,7 +8242,7 @@
         "y": "37.381133506033464"
       },
       "area": "서현역",
-      "hits": 5,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -8317,7 +8317,7 @@
         "y": "37.477860105010826"
       },
       "area": "위례",
-      "hits": 6,
+      "hits": 8,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -8377,7 +8377,7 @@
         "y": "37.39226645154301"
       },
       "area": "서판교",
-      "hits": 73,
+      "hits": 77,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -9261,7 +9261,7 @@
         "y": "37.2643015895764"
       },
       "area": "수원 인계동",
-      "hits": 50,
+      "hits": 53,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -10022,7 +10022,7 @@
         "y": "37.28763948746389"
       },
       "area": "광교",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-30",
       "result": {
@@ -10826,7 +10826,7 @@
         "y": "37.52390786778749"
       },
       "area": "신사동",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -10921,7 +10921,7 @@
         "y": "37.5189285057073"
       },
       "area": "여의도",
-      "hits": 3,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -11253,7 +11253,7 @@
         "y": "37.50290959337624"
       },
       "area": "강남역",
-      "hits": 6,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -11388,7 +11388,7 @@
         "y": "37.36834866669439"
       },
       "area": "정자동",
-      "hits": 7,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -11686,7 +11686,7 @@
         "y": "37.29173051222782"
       },
       "area": "광교",
-      "hits": 5,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -11762,7 +11762,7 @@
         "y": "37.39771620649867"
       },
       "area": "판교역",
-      "hits": 33,
+      "hits": 34,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -11988,7 +11988,7 @@
         "y": "37.5008533974432"
       },
       "area": "강남역",
-      "hits": 6,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -12140,7 +12140,7 @@
         "y": "37.56027579271471"
       },
       "area": "을지로",
-      "hits": 5,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -12467,7 +12467,7 @@
         "y": "37.347782606640386"
       },
       "area": "미금역",
-      "hits": 36,
+      "hits": 34,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -12881,7 +12881,7 @@
         "y": "37.441488484971075"
       },
       "area": "성남 신흥동",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -12969,7 +12969,7 @@
         "y": "37.37269696861949"
       },
       "area": "정자동",
-      "hits": 3,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -13263,7 +13263,7 @@
         "y": "37.43084757783676"
       },
       "area": "성남 모란",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -13335,7 +13335,7 @@
       "verifiedAt": "2026-12-01",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-03",
         "signals": []
       }
     },
@@ -13820,7 +13820,7 @@
         "y": "37.46630920859209"
       },
       "area": "위례",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -14212,9 +14212,84 @@
         "y": "37.36080985829481"
       },
       "area": "정자동",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
-      "firstSeen": "2026-11-25"
+      "firstSeen": "2026-11-25",
+      "result": {
+        "corkage": {
+          "status": "unknown",
+          "reviewSignal": "paid",
+          "freeBottles": null,
+          "drinkTypes": [
+            "와인",
+            "사케"
+          ],
+          "extraFee": "후기상 병당 2만원 언급",
+          "glassIce": null,
+          "minOrder": null,
+          "conditions": [],
+          "freeMentions": 0,
+          "paidMentions": 5,
+          "verifiedAt": null,
+          "verificationMethod": "review",
+          "reviewCheckedAt": "2026-12-03"
+        },
+        "evidence": [
+          {
+            "title": "정자역 인근 회식 후기, 숙성회로 시작해서 맥주로 마무리! (f. 물고....",
+            "url": "https://blog.naver.com/bnh9288/224431556782",
+            "date": "2026-10-05",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "분당 정자동 맛집 코스, 청국장부터 드립커피와 숙성회 무한리필까....",
+            "url": "https://blog.naver.com/amh5743/224411440759",
+            "date": "2026-09-21",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "세 번째 방문 물고기자리 구로디지털점 숙성회 무한리필 구디 맛집 ....",
+            "url": "https://blog.naver.com/raranotes/224392126692",
+            "date": "2026-08-27",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "[가락시장역 맛집] 물고기자리 가락점 숙성회 솔직 후기ㅣ회 퀄리티....",
+            "url": "https://blog.naver.com/9roomy_toon/224390049414",
+            "date": "2026-08-25",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "정자역횟집 숙성모듬회 무한리필 콜키지가능 물고기자리",
+            "url": "https://blog.naver.com/miguret/224307592268",
+            "date": "2026-06-06",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "꽉 차게 행복했던 2025 3월 part.1",
+            "url": "https://blog.naver.com/dbwls5166/224304313845",
+            "date": "2026-06-02",
+            "source": "naver-blog",
+            "signal": "mention"
+          }
+        ],
+        "tags": [
+          "주차",
+          "단체",
+          "뷰"
+        ]
+      },
+      "verifiedAt": "2026-12-03",
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-03",
+        "signals": []
+      }
     },
     "49196238": {
       "place": {
@@ -14597,7 +14672,7 @@
         "y": "37.474437958449485"
       },
       "area": "위례",
-      "hits": 14,
+      "hits": 13,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -14971,7 +15046,7 @@
         "y": "37.52033857670919"
       },
       "area": "여의도",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -15195,7 +15270,7 @@
         "y": "37.49699476707594"
       },
       "area": "강남역",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -15495,7 +15570,7 @@
         "y": "37.51884402036536"
       },
       "area": "신사동",
-      "hits": 10,
+      "hits": 12,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -16042,7 +16117,7 @@
         "y": "37.36133758694464"
       },
       "area": "정자동",
-      "hits": 3,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -16218,7 +16293,7 @@
         "y": "37.36531235467927"
       },
       "area": "정자동",
-      "hits": 30,
+      "hits": 29,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -16335,7 +16410,7 @@
         "y": "37.5496968405475"
       },
       "area": "합정",
-      "hits": 6,
+      "hits": 8,
       "localHint": false,
       "firstSeen": "2026-11-27",
       "result": {
@@ -16754,7 +16829,7 @@
         "y": "37.3695941114475"
       },
       "area": "정자동",
-      "hits": 10,
+      "hits": 11,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -16847,7 +16922,7 @@
         "y": "37.29018470481569"
       },
       "area": "광교",
-      "hits": 30,
+      "hits": 29,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -16977,7 +17052,7 @@
         "y": "37.26532426518665"
       },
       "area": "수원 인계동",
-      "hits": 27,
+      "hits": 26,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -17134,7 +17209,7 @@
         "y": "37.38139839648758"
       },
       "area": "수내역",
-      "hits": 6,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -17394,7 +17469,7 @@
         "y": "37.268343858087185"
       },
       "area": "수원역",
-      "hits": 20,
+      "hits": 19,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -18490,7 +18565,7 @@
           "paidMentions": 1,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-28"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
           {
@@ -18538,7 +18613,7 @@
         ],
         "tags": []
       },
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-03",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-11-28",
@@ -18561,7 +18636,7 @@
         "y": "37.26780048269285"
       },
       "area": "수원역",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -19407,7 +19482,7 @@
         "y": "37.5462726859187"
       },
       "area": "성수동",
-      "hits": 7,
+      "hits": 8,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -19953,7 +20028,7 @@
         "y": "37.36288651033269"
       },
       "area": "정자동",
-      "hits": 27,
+      "hits": 25,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -20084,10 +20159,10 @@
           "minOrder": null,
           "conditions": [],
           "freeMentions": 1,
-          "paidMentions": 13,
+          "paidMentions": 14,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-28"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
           {
@@ -20138,10 +20213,11 @@
           "분위기",
           "룸",
           "주차",
-          "단체"
+          "단체",
+          "뷰"
         ]
       },
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-03",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-11-28",
@@ -20499,7 +20575,7 @@
         "y": "37.2634238205249"
       },
       "area": "수원 인계동",
-      "hits": 22,
+      "hits": 23,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -20891,7 +20967,7 @@
         "y": "37.51956207995369"
       },
       "area": "여의도",
-      "hits": 16,
+      "hits": 14,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -21311,7 +21387,7 @@
         "y": "37.49888963573744"
       },
       "area": "강남역",
-      "hits": 2,
+      "hits": 3,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -21807,7 +21883,7 @@
         "y": "37.5608248747538"
       },
       "area": "연남동",
-      "hits": 118,
+      "hits": 123,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -22045,7 +22121,7 @@
         "y": "37.5620095537574"
       },
       "area": "연남동",
-      "hits": 13,
+      "hits": 12,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -22291,12 +22367,12 @@
           "paidMentions": 0,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-28"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [],
         "tags": []
       },
-      "verifiedAt": "2026-11-28"
+      "verifiedAt": "2026-12-03"
     },
     "339004790": {
       "place": {
@@ -22861,7 +22937,7 @@
         "y": "37.5452132553594"
       },
       "area": "합정",
-      "hits": 73,
+      "hits": 74,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -23417,12 +23493,26 @@
           "minOrder": null,
           "conditions": [],
           "freeMentions": 2,
-          "paidMentions": 7,
+          "paidMentions": 6,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-28"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
+          {
+            "title": "을지로 야장 달맞이광장바베큐 본점 후기 l 1065번 웨이팅 3시간, 기....",
+            "url": "https://blog.naver.com/jungjin2u/224500377000",
+            "date": "2026-12-01",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "[신사]신사역 술집 을지로 웨이팅 핫플맛집 달맞이광장바베큐 신사....",
+            "url": "https://blog.naver.com/pm_0828/224499149693",
+            "date": "2026-12-01",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
           {
             "title": "수원역 야장맛집 숯불치킨과 육즙가득 소세지 달맞이광장바베큐 수....",
             "url": "https://blog.naver.com/kimyunjijiji/224487473125",
@@ -23450,20 +23540,6 @@
             "date": "2026-11-09",
             "source": "naver-blog",
             "signal": "mention"
-          },
-          {
-            "title": "제 (가을) 일상을 보세요",
-            "url": "https://blog.naver.com/sodam0907/224470261000",
-            "date": "2026-11-09",
-            "source": "naver-blog",
-            "signal": "free"
-          },
-          {
-            "title": "수원역 맛집 달맞이광장바베큐 신상 바베큐 하우스 소금바베큐 후....",
-            "url": "https://blog.naver.com/ja0643/224466916035",
-            "date": "2026-11-06",
-            "source": "naver-blog",
-            "signal": "mention"
           }
         ],
         "tags": [
@@ -23471,7 +23547,7 @@
           "단체"
         ]
       },
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-03",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-11-28",
@@ -23688,7 +23764,7 @@
         "y": "37.5629125508635"
       },
       "area": "연남동",
-      "hits": 37,
+      "hits": 36,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -25779,7 +25855,7 @@
       "verifiedAt": "2026-12-01",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-03",
         "signals": []
       }
     },
@@ -26077,7 +26153,7 @@
         "y": "37.3939264723571"
       },
       "area": "백현동",
-      "hits": 40,
+      "hits": 38,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -26280,7 +26356,7 @@
         "y": "37.5176401138436"
       },
       "area": "잠실",
-      "hits": 11,
+      "hits": 10,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -26853,7 +26929,7 @@
         "y": "37.5033414333597"
       },
       "area": "강남역",
-      "hits": 8,
+      "hits": 6,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -27222,7 +27298,7 @@
         "y": "37.43153822079149"
       },
       "area": "성남 모란",
-      "hits": 2,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -27481,7 +27557,7 @@
         "y": "37.246631770961"
       },
       "area": "영통",
-      "hits": 231,
+      "hits": 233,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -28977,7 +29053,7 @@
         "y": "37.5095972949274"
       },
       "area": "잠실",
-      "hits": 35,
+      "hits": 34,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -29266,7 +29342,7 @@
         "y": "37.5588686505683"
       },
       "area": "연남동",
-      "hits": 2,
+      "hits": 1,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -29529,12 +29605,40 @@
           "minOrder": null,
           "conditions": [],
           "freeMentions": 2,
-          "paidMentions": 15,
+          "paidMentions": 16,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-28"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
+          {
+            "title": "성수 심퍼티쿠시 데이트 소개팅 맛집으로 추천",
+            "url": "https://blog.naver.com/yoojeongg_/224502164203",
+            "date": "2026-12-03",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "성수 심퍼티쿠시 성수점 3인 프리미엄 세트 랍스터 비스큐 로제 파....",
+            "url": "https://blog.naver.com/hanip_record/224501301120",
+            "date": "2026-12-02",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "2026 서울 연말 모임 데이트 분위기 맛집 핫플 BEST 4 (명동 성수 청담 ....",
+            "url": "https://blog.naver.com/heesukk111/224499697293",
+            "date": "2026-12-01",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "구의 이스트폴 맛집 연말 데이트 추천 심퍼티쿠시 이스트폴점",
+            "url": "https://blog.naver.com/ek_328/224500348721",
+            "date": "2026-12-01",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
           {
             "title": "연말 모임·데이트하기 좋은 서울 분위기 맛집 4곳 — 성수·을지로·....",
             "url": "https://blog.naver.com/h__3010/224492695687",
@@ -29548,34 +29652,6 @@
             "date": "2026-11-25",
             "source": "naver-blog",
             "signal": "mention"
-          },
-          {
-            "title": "뚝섬역 1분 성수 소개팅 맛집, 심퍼티쿠시 성수점 후기 (메뉴 가격, ....",
-            "url": "https://blog.naver.com/koyapick/224485749445",
-            "date": "2026-11-24",
-            "source": "naver-blog",
-            "signal": "paid"
-          },
-          {
-            "title": "성수 크리스마스 맛집 심퍼티쿠시 성수 | 통창 대형 트리 뷰 파스타 ....",
-            "url": "https://blog.naver.com/aileen2426/224488869815",
-            "date": "2026-11-23",
-            "source": "naver-blog",
-            "signal": "paid"
-          },
-          {
-            "title": "성수동 양식 맛집 심퍼티쿠시 파스타 스테이크 가격 주차 정보 안내",
-            "url": "https://blog.naver.com/bghj1234/224464954613",
-            "date": "2026-11-20",
-            "source": "naver-blog",
-            "signal": "paid"
-          },
-          {
-            "title": "성수 기념일 맛집 추천, 심퍼티쿠시 성수점 가성비 좋은 메뉴와 분....",
-            "url": "https://blog.naver.com/dhk0703/224455045418",
-            "date": "2026-10-27",
-            "source": "naver-blog",
-            "signal": "mention"
           }
         ],
         "tags": [
@@ -29587,7 +29663,7 @@
           "뷰"
         ]
       },
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-03",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-11-28",
@@ -29811,7 +29887,7 @@
       "verifiedAt": "2026-12-01",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-03",
         "signals": []
       }
     },
@@ -30029,7 +30105,7 @@
         "y": "37.5627643609735"
       },
       "area": "연남동",
-      "hits": 17,
+      "hits": 14,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -30575,6 +30651,26 @@
       "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25"
+    },
+    "687885164": {
+      "place": {
+        "address_name": "서울 종로구 인사동 154-4",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 해물,생선 > 회",
+        "distance": "",
+        "id": "687885164",
+        "phone": "0507-1482-0978",
+        "place_name": "코미도리 종각",
+        "place_url": "http://place.map.kakao.com/687885164",
+        "road_address_name": "서울 종로구 인사동길 15-7",
+        "x": "126.986245243896",
+        "y": "37.5720997590992"
+      },
+      "area": "종로",
+      "hits": 0,
+      "localHint": false,
+      "firstSeen": "2026-12-03"
     },
     "689252135": {
       "place": {
@@ -31607,7 +31703,7 @@
         "y": "37.5287226823542"
       },
       "area": "이태원",
-      "hits": 6,
+      "hits": 7,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -31839,7 +31935,7 @@
         "y": "37.5350512583555"
       },
       "area": "이태원",
-      "hits": 5,
+      "hits": 4,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -32469,7 +32565,7 @@
         "y": "37.56937952786268"
       },
       "area": "을지로",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -32489,9 +32585,16 @@
           "paidMentions": 2,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-25"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
+          {
+            "title": "종로 데이트 성지 종각고기집 죽마고돈 와인 콜키지",
+            "url": "https://blog.naver.com/laviolaa/224475419731",
+            "date": "2026-11-13",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
           {
             "title": "종각역 고기집 미나리삼겹살 죽마고돈",
             "url": "https://blog.naver.com/lhlee602/223488755954",
@@ -32526,13 +32629,6 @@
             "date": "2023-10-18",
             "source": "naver-blog",
             "signal": "mention"
-          },
-          {
-            "title": "[종로 맛집] 돈마카세를 즐길 수 있는 종각 고기 맛집, 죽마고돈",
-            "url": "https://blog.naver.com/jdr0527/223160427029",
-            "date": "2023-07-19",
-            "source": "naver-blog",
-            "signal": "mention"
           }
         ],
         "tags": [
@@ -32540,7 +32636,7 @@
           "단체"
         ]
       },
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-03",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-12-02",
@@ -33040,7 +33136,7 @@
           "paidMentions": 0,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-28"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
           {
@@ -33053,7 +33149,7 @@
         ],
         "tags": []
       },
-      "verifiedAt": "2026-11-28"
+      "verifiedAt": "2026-12-03"
     },
     "782577283": {
       "place": {
@@ -33187,7 +33283,7 @@
         "y": "37.49959736693698"
       },
       "area": "강남역",
-      "hits": 3,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -33442,7 +33538,7 @@
         "y": "37.2930518587864"
       },
       "area": "광교",
-      "hits": 14,
+      "hits": 15,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -33769,7 +33865,7 @@
         "y": "37.5345680737999"
       },
       "area": "이태원",
-      "hits": 4,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -33858,7 +33954,7 @@
         "y": "37.29262719802653"
       },
       "area": "광교",
-      "hits": 37,
+      "hits": 36,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -35116,7 +35212,7 @@
         "y": "37.5716804488954"
       },
       "area": "을지로",
-      "hits": 30,
+      "hits": 29,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -35597,7 +35693,7 @@
         "y": "37.2981173102251"
       },
       "area": "광교",
-      "hits": 2,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -35772,7 +35868,7 @@
         "y": "37.547902606941484"
       },
       "area": "성수동",
-      "hits": 7,
+      "hits": 6,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -36086,7 +36182,7 @@
         "y": "37.41084980804417"
       },
       "area": "야탑역",
-      "hits": 33,
+      "hits": 34,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -37037,9 +37133,81 @@
         "y": "37.41190868829508"
       },
       "area": "야탑역",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
-      "firstSeen": "2026-11-25"
+      "firstSeen": "2026-11-25",
+      "result": {
+        "corkage": {
+          "status": "unknown",
+          "reviewSignal": "paid",
+          "freeBottles": null,
+          "drinkTypes": [],
+          "extraFee": "후기상 20,000원 언급",
+          "glassIce": null,
+          "minOrder": null,
+          "conditions": [],
+          "freeMentions": 0,
+          "paidMentions": 7,
+          "verifiedAt": null,
+          "verificationMethod": "review",
+          "reviewCheckedAt": "2026-12-03"
+        },
+        "evidence": [
+          {
+            "title": "[맛집] 성남 분당 야탑 물고기자리 야탑점 퀄리티 좋은 무한리필 횟....",
+            "url": "https://blog.naver.com/i_luv_zoe/224235092591",
+            "date": "2026-03-31",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "야탑 먹자골목 맛집 야탑역 횟집 숙성 모둠회 무한리필 물고기자리 ....",
+            "url": "https://blog.naver.com/sunnyji-/224096979608",
+            "date": "2025-12-03",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "경고 정자역 '물고기자리 ' 한 번 가면 다른 숙성회는 쳐다도 못 봅....",
+            "url": "https://blog.naver.com/kevin_guchil/224049742839",
+            "date": "2025-10-22",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "분당 야탑역 숙성회 맛집 물고기자리 횟집 내돈내산 추천",
+            "url": "https://blog.naver.com/stp444/223995604321",
+            "date": "2025-09-04",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "송파맛집 l 회식하기 좋은 곳 ‘물고기자리’ 무한리필 숙성회",
+            "url": "https://blog.naver.com/grayinthedark/223898027200",
+            "date": "2025-06-13",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "분당횟집 활숙성회 무한리필 물고기자리 야탑점",
+            "url": "https://blog.naver.com/koeunju1026/223668085230",
+            "date": "2024-11-21",
+            "source": "naver-blog",
+            "signal": "paid"
+          }
+        ],
+        "tags": [
+          "주차",
+          "단체",
+          "뷰"
+        ]
+      },
+      "verifiedAt": "2026-12-03",
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-03",
+        "signals": []
+      }
     },
     "913935960": {
       "place": {
@@ -37097,7 +37265,7 @@
         "y": "37.412798311527645"
       },
       "area": "야탑역",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -37618,7 +37786,7 @@
         "y": "37.37962264924432"
       },
       "area": "수내역",
-      "hits": 4,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-12-01",
       "result": {
@@ -37791,7 +37959,7 @@
         "y": "37.3867288814895"
       },
       "area": "서현역",
-      "hits": 33,
+      "hits": 34,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -37924,7 +38092,7 @@
         "y": "37.39749899569421"
       },
       "area": "판교역",
-      "hits": 30,
+      "hits": 29,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -38195,7 +38363,7 @@
         "y": "37.5554494589204"
       },
       "area": "합정",
-      "hits": 6,
+      "hits": 8,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -38309,7 +38477,7 @@
         "y": "37.370294613954606"
       },
       "area": "정자동",
-      "hits": 6,
+      "hits": 9,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -38557,7 +38725,7 @@
         "y": "37.39584411547252"
       },
       "area": "판교역",
-      "hits": 27,
+      "hits": 28,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -39413,7 +39581,7 @@
         "y": "37.569050818571924"
       },
       "area": "종로",
-      "hits": 25,
+      "hits": 29,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -39765,7 +39933,7 @@
         "y": "37.5210146876137"
       },
       "area": "여의도",
-      "hits": 50,
+      "hits": 49,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -40017,7 +40185,7 @@
         "y": "37.5349971929501"
       },
       "area": "이태원",
-      "hits": 15,
+      "hits": 14,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -40634,7 +40802,7 @@
         "y": "37.402048396236225"
       },
       "area": "판교역",
-      "hits": 4,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -41146,6 +41314,26 @@
       "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25"
+    },
+    "1058429491": {
+      "place": {
+        "address_name": "경기 수원시 영통구 원천동 92-7",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기 > 갈비",
+        "distance": "",
+        "id": "1058429491",
+        "phone": "031-216-6280",
+        "place_name": "천지연 수원원천점",
+        "place_url": "http://place.map.kakao.com/1058429491",
+        "road_address_name": "경기 수원시 영통구 중부대로 325",
+        "x": "127.051526957501",
+        "y": "37.2738488201009"
+      },
+      "area": "영통",
+      "hits": 0,
+      "localHint": false,
+      "firstSeen": "2026-12-03"
     },
     "1059695134": {
       "place": {
@@ -42094,6 +42282,83 @@
         "signals": []
       }
     },
+    "1091091414": {
+      "place": {
+        "address_name": "서울 종로구 당주동 38-2",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 해물,생선 > 회",
+        "distance": "",
+        "id": "1091091414",
+        "phone": "010-2121-7081",
+        "place_name": "회포",
+        "place_url": "http://place.map.kakao.com/1091091414",
+        "road_address_name": "서울 종로구 새문안로5길 10",
+        "x": "126.97502873280489",
+        "y": "37.57110141875676"
+      },
+      "area": "종로",
+      "hits": 2,
+      "localHint": false,
+      "firstSeen": "2026-12-03",
+      "result": {
+        "corkage": {
+          "status": "unknown",
+          "reviewSignal": "free",
+          "freeBottles": null,
+          "drinkTypes": [
+            "와인",
+            "소주·전통주"
+          ],
+          "extraFee": null,
+          "glassIce": null,
+          "minOrder": null,
+          "conditions": [],
+          "freeMentions": 3,
+          "paidMentions": 0,
+          "verifiedAt": null,
+          "verificationMethod": "review",
+          "reviewCheckedAt": "2026-12-03"
+        },
+        "evidence": [
+          {
+            "title": "광화문 콜키지프리식당 분위기좋은 횟집 회포",
+            "url": "https://blog.naver.com/pjkseoul/224282794717",
+            "date": "2026-05-12",
+            "source": "naver-blog",
+            "signal": "free"
+          },
+          {
+            "title": "전지적 참견시점 이상윤 편, 배우들과 회식 장소 '회포' - 광화문 방....",
+            "url": "https://blog.naver.com/hyo_kim11/224175617726",
+            "date": "2026-02-08",
+            "source": "naver-blog",
+            "signal": "free"
+          },
+          {
+            "title": "광화문 맛집 해물포차 회포 - 콜키지프리 회, 해산물에 진심인 술집",
+            "url": "https://blog.naver.com/semins77/224069657889",
+            "date": "2025-11-09",
+            "source": "naver-blog",
+            "signal": "free"
+          },
+          {
+            "title": "대방어 맛집 베스트 추천 top 10",
+            "url": "https://hotel-iu.tistory.com/7594",
+            "date": "2025-01-16",
+            "source": "naver-blog",
+            "signal": "mention"
+          }
+        ],
+        "tags": []
+      },
+      "verifiedAt": "2026-12-03",
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-03",
+        "signals": []
+      }
+    },
     "1092032176": {
       "place": {
         "address_name": "서울 강남구 신사동 506-4",
@@ -42110,7 +42375,7 @@
         "y": "37.5205041140782"
       },
       "area": "신사동",
-      "hits": 11,
+      "hits": 10,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -42326,7 +42591,7 @@
         "y": "37.2690268496078"
       },
       "area": "수원역",
-      "hits": 18,
+      "hits": 15,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -42416,7 +42681,7 @@
         "y": "37.387793137852"
       },
       "area": "서현역",
-      "hits": 12,
+      "hits": 11,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -42613,7 +42878,7 @@
         "y": "37.364603141377785"
       },
       "area": "정자동",
-      "hits": 22,
+      "hits": 23,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -42858,7 +43123,7 @@
         "y": "37.5221805954256"
       },
       "area": "여의도",
-      "hits": 29,
+      "hits": 26,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -43646,7 +43911,7 @@
         "y": "37.5253407921526"
       },
       "area": "신사동",
-      "hits": 2,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -44002,7 +44267,7 @@
         "y": "37.3860479931367"
       },
       "area": "서현역",
-      "hits": 7,
+      "hits": 8,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -44136,7 +44401,7 @@
         "y": "37.29170158506528"
       },
       "area": "광교",
-      "hits": 33,
+      "hits": 34,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -44413,7 +44678,7 @@
         "y": "37.49478545757078"
       },
       "area": "강남역",
-      "hits": 66,
+      "hits": 71,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -45146,7 +45411,7 @@
         "y": "37.265566936031"
       },
       "area": "수원 인계동",
-      "hits": 16,
+      "hits": 18,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -45354,7 +45619,7 @@
         "y": "37.39747912386164"
       },
       "area": "서판교",
-      "hits": 4,
+      "hits": 3,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -46362,7 +46627,7 @@
         "y": "37.429473003894"
       },
       "area": "성남 모란",
-      "hits": 10,
+      "hits": 11,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -46659,7 +46924,7 @@
         "y": "37.447894335793414"
       },
       "area": "성남 신흥동",
-      "hits": 2,
+      "hits": 3,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -46880,7 +47145,7 @@
         "y": "37.2645161980618"
       },
       "area": "수원 인계동",
-      "hits": 30,
+      "hits": 31,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -47237,6 +47502,26 @@
       "localHint": false,
       "firstSeen": "2026-11-25"
     },
+    "1306429661": {
+      "place": {
+        "address_name": "서울 성동구 성수동1가 8-37",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 육류,고기",
+        "distance": "",
+        "id": "1306429661",
+        "phone": "",
+        "place_name": "우일뭉티기 두번째이야기",
+        "place_url": "http://place.map.kakao.com/1306429661",
+        "road_address_name": "서울 성동구 왕십리로4길 24-3",
+        "x": "127.046546260161",
+        "y": "37.5468670736645"
+      },
+      "area": "성수동",
+      "hits": 0,
+      "localHint": false,
+      "firstSeen": "2026-12-03"
+    },
     "1307194713": {
       "place": {
         "address_name": "경기 성남시 중원구 성남동 2396",
@@ -47353,7 +47638,7 @@
         "y": "37.57103206070338"
       },
       "area": "을지로",
-      "hits": 30,
+      "hits": 29,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -47469,7 +47754,7 @@
         "y": "37.5391523313481"
       },
       "area": "이태원",
-      "hits": 4,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -47888,7 +48173,7 @@
         "y": "37.387685864038005"
       },
       "area": "서현역",
-      "hits": 3,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -48120,17 +48405,24 @@
             "와인",
             "위스키"
           ],
-          "extraFee": "후기상 3만원 언급",
+          "extraFee": "후기상 병당 3만원 언급",
           "glassIce": null,
           "minOrder": null,
           "conditions": [],
           "freeMentions": 12,
-          "paidMentions": 7,
+          "paidMentions": 8,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-28"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
+          {
+            "title": "스시츠바키, 압구정로데오 10만원 이하 가성비 스시 오마카세 맛집 (....",
+            "url": "https://blog.naver.com/gh01424/224497716128",
+            "date": "2026-11-30",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
           {
             "title": "[압구정로데오역] 신사동 스시오마카세 스시츠바키, 가격·맛·접객 ....",
             "url": "https://blog.naver.com/hongstreet_/224418639670",
@@ -48165,20 +48457,13 @@
             "date": "2026-02-16",
             "source": "naver-blog",
             "signal": "mention"
-          },
-          {
-            "title": "신사 압구정로데오 오마카세 - [스시츠바키] 또다시 방문한 콜키지 ....",
-            "url": "https://blog.naver.com/ranislog/224155536710",
-            "date": "2026-01-22",
-            "source": "naver-blog",
-            "signal": "mention"
           }
         ],
         "tags": [
           "룸"
         ]
       },
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-03",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-11-28",
@@ -48435,7 +48720,7 @@
         "y": "37.53505940791925"
       },
       "area": "이태원",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -48455,7 +48740,7 @@
           "paidMentions": 0,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-25"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
           {
@@ -48508,7 +48793,7 @@
           "뷰"
         ]
       },
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-03",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-12-02",
@@ -49422,7 +49707,7 @@
         "y": "37.5212952414264"
       },
       "area": "여의도",
-      "hits": 11,
+      "hits": 10,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -49517,7 +49802,7 @@
         "y": "37.5504139003975"
       },
       "area": "합정",
-      "hits": 12,
+      "hits": 13,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -49948,9 +50233,65 @@
         "y": "37.43341055049555"
       },
       "area": "성남 모란",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
-      "firstSeen": "2026-11-25"
+      "firstSeen": "2026-11-25",
+      "result": {
+        "corkage": {
+          "status": "unknown",
+          "reviewSignal": "free",
+          "freeBottles": null,
+          "drinkTypes": [
+            "와인"
+          ],
+          "extraFee": null,
+          "glassIce": null,
+          "minOrder": null,
+          "conditions": [],
+          "freeMentions": 3,
+          "paidMentions": 0,
+          "verifiedAt": null,
+          "verificationMethod": "review",
+          "reviewCheckedAt": "2026-12-03"
+        },
+        "evidence": [
+          {
+            "title": "모란역 맛집 류돈 구워주는 고기집 류돈 내돈내산 리뷰 및 주차장 ....",
+            "url": "https://blog.naver.com/hhh_jns/224190497300",
+            "date": "2026-02-21",
+            "source": "naver-blog",
+            "signal": "free"
+          },
+          {
+            "title": "~1.9",
+            "url": "https://blog.naver.com/always_gd_88/223317087057",
+            "date": "2024-01-09",
+            "source": "naver-blog",
+            "signal": "free"
+          },
+          {
+            "title": "연말",
+            "url": "https://blog.naver.com/yuraaaa_/223297124026",
+            "date": "2023-12-19",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "[성남/여수동] 우리동네 참숯 생고기, 된찌 맛집 고야식당 후기",
+            "url": "https://blog.naver.com/hiroshi18/223167534910",
+            "date": "2023-07-27",
+            "source": "naver-blog",
+            "signal": "free"
+          }
+        ],
+        "tags": []
+      },
+      "verifiedAt": "2026-12-03",
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-03",
+        "signals": []
+      }
     },
     "1407616315": {
       "place": {
@@ -50037,7 +50378,7 @@
         "y": "37.5608141263288"
       },
       "area": "연남동",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -50114,7 +50455,7 @@
         "y": "37.3770482351715"
       },
       "area": "수내역",
-      "hits": 51,
+      "hits": 50,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -50344,7 +50685,7 @@
         "y": "37.5596614249243"
       },
       "area": "연남동",
-      "hits": 18,
+      "hits": 17,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -50598,7 +50939,7 @@
         "y": "37.39413578931001"
       },
       "area": "판교역",
-      "hits": 26,
+      "hits": 25,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -50665,7 +51006,7 @@
           "paidMentions": 8,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-28"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
           {
@@ -50720,7 +51061,7 @@
           "늦게까지"
         ]
       },
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-03",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-11-28",
@@ -52476,7 +52817,7 @@
         "y": "37.5103363825724"
       },
       "area": "잠실",
-      "hits": 6,
+      "hits": 8,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -52588,7 +52929,7 @@
         "y": "37.4952559571223"
       },
       "area": "강남역",
-      "hits": 27,
+      "hits": 28,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -52818,7 +53159,7 @@
         "y": "37.5238601476218"
       },
       "area": "여의도",
-      "hits": 7,
+      "hits": 6,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -52956,7 +53297,7 @@
         "y": "37.300729104204436"
       },
       "area": "광교",
-      "hits": 12,
+      "hits": 10,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -53304,7 +53645,7 @@
         "y": "37.51956626403234"
       },
       "area": "신사동",
-      "hits": 66,
+      "hits": 64,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -53400,7 +53741,7 @@
         "y": "37.3845713462609"
       },
       "area": "정자동",
-      "hits": 54,
+      "hits": 53,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -54234,7 +54575,7 @@
         "y": "37.37204648870636"
       },
       "area": "정자동",
-      "hits": 3,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -54772,7 +55113,7 @@
         "y": "37.36182779001034"
       },
       "area": "정자동",
-      "hits": 10,
+      "hits": 9,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -54887,7 +55228,7 @@
         "y": "37.294525354282"
       },
       "area": "광교",
-      "hits": 2,
+      "hits": 3,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -55334,7 +55675,7 @@
         "y": "37.5493502616148"
       },
       "area": "성수동",
-      "hits": 34,
+      "hits": 31,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -55431,7 +55772,7 @@
         "y": "37.52120511736796"
       },
       "area": "여의도",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -55449,10 +55790,10 @@
           "minOrder": null,
           "conditions": [],
           "freeMentions": 1,
-          "paidMentions": 9,
+          "paidMentions": 7,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-25"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
           {
@@ -55499,11 +55840,10 @@
           }
         ],
         "tags": [
-          "데이트",
-          "주차"
+          "데이트"
         ]
       },
-      "verifiedAt": "2026-11-25",
+      "verifiedAt": "2026-12-03",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-12-02",
@@ -55546,7 +55886,7 @@
         "y": "37.2879315127006"
       },
       "area": "행궁동",
-      "hits": 28,
+      "hits": 30,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -55837,15 +56177,15 @@
         "address_name": "서울 송파구 방이동 46-6",
         "category_group_code": "FD6",
         "category_group_name": "음식점",
-        "category_name": "음식점 > 아시아음식 > 동남아음식 > 베트남음식",
+        "category_name": "음식점 > 아시아음식 > 동남아음식 > 베트남음식 > 호앙비엣",
         "distance": "",
         "id": "1595285584",
         "phone": "",
         "place_name": "호앙비엣 방이점",
         "place_url": "http://place.map.kakao.com/1595285584",
         "road_address_name": "서울 송파구 백제고분로51길 23",
-        "x": "127.112872444051",
-        "y": "37.5165081282954"
+        "x": "127.11291673511599",
+        "y": "37.51662521636947"
       },
       "area": "잠실",
       "hits": 0,
@@ -56347,7 +56687,7 @@
         "y": "37.5629187302678"
       },
       "area": "연남동",
-      "hits": 6,
+      "hits": 8,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -57267,7 +57607,7 @@
         "y": "37.5299829824432"
       },
       "area": "여의도",
-      "hits": 7,
+      "hits": 6,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -57427,7 +57767,7 @@
         "y": "37.5374502017873"
       },
       "area": "이태원",
-      "hits": 13,
+      "hits": 12,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -57521,7 +57861,7 @@
         "y": "37.5694335334678"
       },
       "area": "종로",
-      "hits": 3,
+      "hits": 4,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -58057,7 +58397,7 @@
         "y": "37.41709581929725"
       },
       "area": "야탑역",
-      "hits": 4,
+      "hits": 3,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -59114,7 +59454,7 @@
         "y": "37.2685077878727"
       },
       "area": "수원역",
-      "hits": 3,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -59169,7 +59509,7 @@
         "y": "37.39177870667812"
       },
       "area": "서판교",
-      "hits": 14,
+      "hits": 13,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -59333,7 +59673,7 @@
       "verifiedAt": "2026-11-26",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-11-26",
+        "checkedAt": "2026-12-03",
         "signals": []
       }
     },
@@ -59487,7 +59827,7 @@
         "y": "37.4674232628865"
       },
       "area": "성남 신흥동",
-      "hits": 5,
+      "hits": 6,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -59581,7 +59921,7 @@
         "y": "37.5286949246729"
       },
       "area": "여의도",
-      "hits": 17,
+      "hits": 16,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -59662,6 +60002,26 @@
         "checkedAt": "2026-12-02",
         "signals": []
       }
+    },
+    "1723957422": {
+      "place": {
+        "address_name": "경기 수원시 영통구 매탄동 1264-2",
+        "category_group_code": "FD6",
+        "category_group_name": "음식점",
+        "category_name": "음식점 > 한식 > 해물,생선 > 회",
+        "distance": "",
+        "id": "1723957422",
+        "phone": "010-8860-3215",
+        "place_name": "오로라회센타",
+        "place_url": "http://place.map.kakao.com/1723957422",
+        "road_address_name": "경기 수원시 영통구 매탄로108번길 28",
+        "x": "127.0450309232809",
+        "y": "37.259788010956996"
+      },
+      "area": "영통",
+      "hits": 0,
+      "localHint": false,
+      "firstSeen": "2026-12-03"
     },
     "1725530690": {
       "place": {
@@ -60109,7 +60469,7 @@
         "y": "37.5110800927465"
       },
       "area": "잠실",
-      "hits": 20,
+      "hits": 19,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -60302,7 +60662,7 @@
         "y": "37.3975107617368"
       },
       "area": "판교역",
-      "hits": 85,
+      "hits": 82,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -60416,7 +60776,7 @@
         "y": "37.2786283307857"
       },
       "area": "행궁동",
-      "hits": 897,
+      "hits": 883,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -60535,7 +60895,7 @@
         "y": "37.395223541099234"
       },
       "area": "판교역",
-      "hits": 12,
+      "hits": 10,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -61100,7 +61460,7 @@
         "y": "37.2650511308966"
       },
       "area": "수원 인계동",
-      "hits": 10,
+      "hits": 9,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -61643,7 +62003,7 @@
         "y": "37.5197643484247"
       },
       "area": "여의도",
-      "hits": 12,
+      "hits": 10,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -62415,9 +62775,82 @@
         "y": "37.5109805838835"
       },
       "area": "잠실",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
-      "firstSeen": "2026-11-25"
+      "firstSeen": "2026-11-25",
+      "result": {
+        "corkage": {
+          "status": "unknown",
+          "reviewSignal": "paid",
+          "freeBottles": null,
+          "drinkTypes": [
+            "사케"
+          ],
+          "extraFee": "후기상 병당 2만원 언급",
+          "glassIce": null,
+          "minOrder": null,
+          "conditions": [],
+          "freeMentions": 1,
+          "paidMentions": 6,
+          "verifiedAt": null,
+          "verificationMethod": "review",
+          "reviewCheckedAt": "2026-12-03"
+        },
+        "evidence": [
+          {
+            "title": "[잠실ㅣ맛집] 잠실 회 무한리필 물고기자리 숙성회 코스 가족모임 ....",
+            "url": "https://blog.naver.com/edge_z/224498284909",
+            "date": "2026-11-30",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "물고기자리 횟집 동탄 후기 – 활숙성회 룸 구성과 1인 가격대 정리",
+            "url": "https://blog.naver.com/corgisky/224477854806",
+            "date": "2026-11-17",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "물고기자리 잠실점 숙성회 무한리필 퀄리티 좋은데?",
+            "url": "https://blog.naver.com/tact_1663/224399914533",
+            "date": "2026-09-03",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "세 번째 방문 물고기자리 구로디지털점 숙성회 무한리필 구디 맛집 ....",
+            "url": "https://blog.naver.com/raranotes/224392126692",
+            "date": "2026-08-27",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "[가락시장 맛집] 리필 가능한 모둠 숙성회 코스 ‘물고기자리’ 히....",
+            "url": "https://blog.naver.com/chaechaeny/224371476112",
+            "date": "2026-08-07",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "7/2(목) 동북모임 - 물고기자리 잠실점",
+            "url": "https://blog.naver.com/aneshim/224336070954",
+            "date": "2026-07-04",
+            "source": "naver-blog",
+            "signal": "paid"
+          }
+        ],
+        "tags": [
+          "룸",
+          "단체"
+        ]
+      },
+      "verifiedAt": "2026-12-03",
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-03",
+        "signals": []
+      }
     },
     "1824692932": {
       "place": {
@@ -62796,7 +63229,7 @@
         "y": "37.5228996535825"
       },
       "area": "여의도",
-      "hits": 7,
+      "hits": 10,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -63064,7 +63497,7 @@
         "y": "37.3902785165099"
       },
       "area": "서판교",
-      "hits": 64,
+      "hits": 65,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -63160,7 +63593,7 @@
         "y": "37.29014030227881"
       },
       "area": "광교",
-      "hits": 2,
+      "hits": 3,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -63562,7 +63995,7 @@
         "y": "37.54968708204191"
       },
       "area": "합정",
-      "hits": 6,
+      "hits": 4,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -64541,7 +64974,7 @@
         "y": "37.5293274919952"
       },
       "area": "여의도",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-28",
       "result": {
@@ -64557,11 +64990,11 @@
           "glassIce": null,
           "minOrder": null,
           "conditions": [],
-          "freeMentions": 15,
+          "freeMentions": 14,
           "paidMentions": 3,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-28"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
           {
@@ -64613,7 +65046,7 @@
           "단체"
         ]
       },
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-03",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-11-28",
@@ -65767,7 +66200,7 @@
         "y": "37.548742370939074"
       },
       "area": "합정",
-      "hits": 14,
+      "hits": 10,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -66711,7 +67144,7 @@
         "y": "37.393762512563484"
       },
       "area": "백현동",
-      "hits": 33,
+      "hits": 34,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -67332,7 +67765,7 @@
         "y": "37.50092437222819"
       },
       "area": "강남역",
-      "hits": 2,
+      "hits": 3,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -67694,9 +68127,37 @@
         "y": "37.3489259391805"
       },
       "area": "미금역",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
-      "firstSeen": "2026-11-25"
+      "firstSeen": "2026-11-25",
+      "result": {
+        "corkage": {
+          "status": "unknown",
+          "reviewSignal": "none",
+          "freeBottles": null,
+          "drinkTypes": [],
+          "extraFee": null,
+          "glassIce": null,
+          "minOrder": null,
+          "conditions": [],
+          "freeMentions": 0,
+          "paidMentions": 0,
+          "verifiedAt": null,
+          "verificationMethod": "review",
+          "reviewCheckedAt": "2026-12-03"
+        },
+        "evidence": [
+          {
+            "title": "송파구 문정동 근처 송파횟집 문정역횟집 물고기자리 송파점",
+            "url": "https://blog.naver.com/cozyclean77/223517576234",
+            "date": "2024-07-18",
+            "source": "naver-blog",
+            "signal": "mention"
+          }
+        ],
+        "tags": []
+      },
+      "verifiedAt": "2026-12-03"
     },
     "2014210208": {
       "place": {
@@ -68305,7 +68766,7 @@
         "y": "37.4756108024759"
       },
       "area": "위례",
-      "hits": 7,
+      "hits": 6,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -68679,9 +69140,83 @@
         "y": "37.2523254938904"
       },
       "area": "영통",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
-      "firstSeen": "2026-11-25"
+      "firstSeen": "2026-11-25",
+      "result": {
+        "corkage": {
+          "status": "unknown",
+          "reviewSignal": "paid",
+          "freeBottles": null,
+          "drinkTypes": [
+            "와인",
+            "사케",
+            "위스키"
+          ],
+          "extraFee": "후기상 2만원 언급",
+          "glassIce": null,
+          "minOrder": null,
+          "conditions": [],
+          "freeMentions": 0,
+          "paidMentions": 3,
+          "verifiedAt": null,
+          "verificationMethod": "review",
+          "reviewCheckedAt": "2026-12-03"
+        },
+        "evidence": [
+          {
+            "title": "서울, 경기 청모 장소 추천 및 축하받았던 날들의 기록.",
+            "url": "https://blog.naver.com/cecimin74/224324606907",
+            "date": "2026-06-23",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "수원영통 가족식사 룸식당 삼도숙성회 망포본점 장소 추천",
+            "url": "https://blog.naver.com/dltjal5157/224194083281",
+            "date": "2026-02-24",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "수원 망포역 맛집 무한리필 숙성회가 맛있는 횟집 물고기자리",
+            "url": "https://blog.naver.com/sul_jae/224071906052",
+            "date": "2025-11-11",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "경고 정자역 '물고기자리 ' 한 번 가면 다른 숙성회는 쳐다도 못 봅....",
+            "url": "https://blog.naver.com/kevin_guchil/224049742839",
+            "date": "2025-10-22",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "탈리스커 와일더 씨 팔리 에디션 단종 돼서 아쉬운 가성비 피트 위....",
+            "url": "https://blog.naver.com/gastroma_rainbow/223913044769",
+            "date": "2025-06-26",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "수원 망포역 맛집 추천 부모님, 가족모임하기 좋은 물고기자리 예약....",
+            "url": "https://blog.naver.com/eunbi_diary/223839081001",
+            "date": "2025-04-18",
+            "source": "naver-blog",
+            "signal": "mention"
+          }
+        ],
+        "tags": [
+          "단체"
+        ]
+      },
+      "verifiedAt": "2026-12-03",
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-03",
+        "signals": []
+      }
     },
     "2063417576": {
       "place": {
@@ -68779,7 +69314,7 @@
         "y": "37.27466240519368"
       },
       "area": "광교",
-      "hits": 26,
+      "hits": 23,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -69025,7 +69560,7 @@
         "y": "37.51825154241591"
       },
       "area": "신사동",
-      "hits": 9,
+      "hits": 7,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -69629,7 +70164,7 @@
         "y": "37.39539068485434"
       },
       "area": "백현동",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -69989,7 +70524,7 @@
         "y": "37.5463938501055"
       },
       "area": "성수동",
-      "hits": 1,
+      "hits": 2,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -70273,7 +70808,7 @@
         "y": "37.5657039826011"
       },
       "area": "을지로",
-      "hits": 3,
+      "hits": 2,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -70492,9 +71027,16 @@
           "paidMentions": 3,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-11-28"
+          "reviewCheckedAt": "2026-12-03"
         },
         "evidence": [
+          {
+            "title": "서울 성수 와인바 분위기 맛집 위하우스 내추럴 와인 추천",
+            "url": "https://blog.naver.com/gilu333/224498845217",
+            "date": "2026-11-30",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
           {
             "title": "[성수 맛집] 아늑한 분위기의 내추럴 와인 전문 와인바, 성수 위하우....",
             "url": "https://blog.naver.com/sye0n_y/224427118401",
@@ -70519,7 +71061,7 @@
         ],
         "tags": []
       },
-      "verifiedAt": "2026-11-28",
+      "verifiedAt": "2026-12-03",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-11-28",
