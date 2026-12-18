@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "source": "네이버 블로그·지역 검색(NAVER API HUB), 카카오 로컬 API 자동 수집 · 블로그는 제목/링크/날짜만",
   "lastRun": {
     "status": "success",
-    "startedAt": "2026-12-17T02:07:19.992Z",
-    "finishedAt": "2026-12-17T05:26:43.200Z",
-    "count": 512,
+    "startedAt": "2026-12-18T01:17:49.888Z",
+    "finishedAt": "2026-12-18T01:23:05.215Z",
+    "count": 518,
     "error": null
   },
-  "lastSuccessAt": "2026-12-17",
+  "lastSuccessAt": "2026-12-18",
   "restaurants": [
     {
       "id": "k1139279291",
@@ -340,7 +340,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -1180,6 +1180,101 @@
       "menus": []
     },
     {
+      "id": "k1712259768",
+      "name": "한소헌",
+      "region": "성남",
+      "area": "분당구 정자동",
+      "food": "고기",
+      "category": "한식 > 육류,고기",
+      "priceFor2": null,
+      "address": "경기 성남시 분당구 성남대로331번길 3-3",
+      "lat": 37.3653793777176,
+      "lng": 127.10777910452799,
+      "phone": "031-711-9220",
+      "sources": [
+        {
+          "provider": "kakao",
+          "label": "카카오맵 장소",
+          "url": "http://place.map.kakao.com/1712259768"
+        }
+      ],
+      "corkage": {
+        "status": "unknown",
+        "reviewSignal": "conditional",
+        "freeBottles": 2,
+        "drinkTypes": [
+          "와인",
+          "위스키"
+        ],
+        "extraFee": null,
+        "glassIce": null,
+        "minOrder": null,
+        "conditions": [],
+        "freeMentions": 34,
+        "paidMentions": 1,
+        "verifiedAt": null,
+        "verificationMethod": "review",
+        "reviewCheckedAt": "2026-12-18"
+      },
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-18",
+        "signals": []
+      },
+      "evidence": [
+        {
+          "title": "[속초 맛집] 치커리생구이, 두 번째 방문에도 역시 맛있다! 예약은 ....",
+          "url": "https://blog.naver.com/www3584/224460568575",
+          "date": "2026-10-31",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "[정자역/한소헌] 한우 600g에 24만원, 콜키지는 무제한 무료! 고기는 ....",
+          "url": "https://blog.naver.com/www3584/224458094252",
+          "date": "2026-10-29",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "분당 모임 정자역 소고기 한소헌 방문 후기",
+          "url": "https://blog.naver.com/mtb69/224264621644",
+          "date": "2026-04-25",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "정자역 고기 맛집 한소헌 생갈비 먹방 후기",
+          "url": "https://blog.naver.com/200041719/224264651449",
+          "date": "2026-04-25",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "정자역 블루리본 고기 맛집 한소헌ㅣ점심 특선 생갈비 정식에 감동....",
+          "url": "https://blog.naver.com/eejet/224260878094",
+          "date": "2026-04-22",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "[한소헌] 정자역 고기 분당 밥집 정자역 저녁 안심 등심 채끝 세트",
+          "url": "https://blog.naver.com/wjy4366/224258334752",
+          "date": "2026-04-20",
+          "source": "naver-blog",
+          "signal": "free"
+        }
+      ],
+      "photos": [],
+      "firstSeen": "2026-11-25",
+      "isSample": false,
+      "tags": [
+        "룸",
+        "단체"
+      ],
+      "menus": []
+    },
+    {
       "id": "k2125620083",
       "name": "원기옥 성수낙낙점",
       "region": "서울",
@@ -1808,7 +1903,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -2291,7 +2386,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -5843,7 +5938,9 @@
         "freeBottles": null,
         "drinkTypes": [
           "와인",
-          "위스키"
+          "사케",
+          "위스키",
+          "소주·전통주"
         ],
         "extraFee": null,
         "glassIce": null,
@@ -5853,7 +5950,7 @@
         "paidMentions": 2,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -5862,16 +5959,30 @@
       },
       "evidence": [
         {
-          "title": "여의도 맛집 민소한우 중앙여의도점, 회식하기 좋은 한우 룸식당",
-          "url": "https://blog.naver.com/aari_n/224513217469",
-          "date": "2026-12-12",
+          "title": "서울 여의도 맛집 한우 맛집 회식하기 좋은 식당 민소한우 중앙여의....",
+          "url": "https://blog.naver.com/dpdmslucy/224519716283",
+          "date": "2026-12-17",
           "source": "naver-blog",
           "signal": "free"
         },
         {
-          "title": "720시간 숙성 한우와 프라이빗 룸까지 갖춘 여의도맛집 민소한우 중....",
-          "url": "https://blog.naver.com/soonysoon/224512554591",
-          "date": "2026-12-11",
+          "title": "여의도맛집 민소한우 중앙여의도점, 720시간 숙성 한우 맛집 여의도 ....",
+          "url": "https://blog.naver.com/vksek1503/224518369431",
+          "date": "2026-12-16",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "여의도 맛집 민소한우 중앙여의도점, 더현대서울 나들이 후 들른 고....",
+          "url": "https://blog.naver.com/lovelya3/224516498709",
+          "date": "2026-12-15",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "여의도 맛집 민소한우 중앙여의도점, 회식하기 좋은 한우 룸식당",
+          "url": "https://blog.naver.com/aari_n/224513217469",
+          "date": "2026-12-12",
           "source": "naver-blog",
           "signal": "free"
         },
@@ -5883,23 +5994,9 @@
           "signal": "free"
         },
         {
-          "title": "여의도역 한우 맛집 회식 추천? 민소한우 점심정식 3인 찐후기",
-          "url": "https://blog.naver.com/hotpink63/224509385879",
-          "date": "2026-12-09",
-          "source": "naver-blog",
-          "signal": "free"
-        },
-        {
-          "title": "여의도 한우 민소, 여의도소고기맛집 여의도역룸식당 점심정식 콜....",
-          "url": "https://blog.naver.com/bgsnd/224508101324",
-          "date": "2026-12-08",
-          "source": "naver-blog",
-          "signal": "free"
-        },
-        {
-          "title": "민소한우 중앙여의도점 | 여의도 맛집 룸 있는 여의도 회식 한우 후....",
-          "url": "https://blog.naver.com/dosemas/224508487496",
-          "date": "2026-12-08",
+          "title": "720시간 숙성 한우와 프라이빗 룸까지 갖춘 여의도맛집 민소한우 중....",
+          "url": "https://blog.naver.com/soonysoon/224512554591",
+          "date": "2026-12-11",
           "source": "naver-blog",
           "signal": "free"
         }
@@ -5955,7 +6052,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -7017,7 +7114,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -8433,6 +8530,102 @@
         "데이트",
         "주차",
         "단체"
+      ],
+      "menus": []
+    },
+    {
+      "id": "k2107986253",
+      "name": "트라가 강남역점",
+      "region": "서울",
+      "area": "서초구 서초동",
+      "food": "양식",
+      "category": "양식",
+      "priceFor2": null,
+      "address": "서울 서초구 강남대로55길 24",
+      "lat": 37.4956721937845,
+      "lng": 127.025553386789,
+      "phone": "02-522-0133",
+      "sources": [
+        {
+          "provider": "kakao",
+          "label": "카카오맵 장소",
+          "url": "http://place.map.kakao.com/2107986253"
+        }
+      ],
+      "corkage": {
+        "status": "unknown",
+        "reviewSignal": "conditional",
+        "freeBottles": 1,
+        "drinkTypes": [
+          "와인"
+        ],
+        "extraFee": null,
+        "glassIce": null,
+        "minOrder": null,
+        "conditions": [],
+        "freeMentions": 25,
+        "paidMentions": 0,
+        "verifiedAt": null,
+        "verificationMethod": "review",
+        "reviewCheckedAt": "2026-12-18"
+      },
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-16",
+        "signals": []
+      },
+      "evidence": [
+        {
+          "title": "[강남역 맛집] 트라가 강남역점, 3인 세트 메뉴부터 콜키지 무료까지....",
+          "url": "https://blog.naver.com/dw454545/224520138963",
+          "date": "2026-12-17",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "강남역 맛집 트라가 강남역점 3인 세트 후기, 콜키지 무료라 연말 모....",
+          "url": "https://blog.naver.com/hertz_u/224518918488",
+          "date": "2026-12-16",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "[강남역 스페인 요리] 연말 모임, 데이트하기 좋은 '트라가 강남역점....",
+          "url": "https://blog.naver.com/nariooooooo/224517960268",
+          "date": "2026-12-16",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "강남역 스페인요리 트라가 강남역점, 통통한 새우 감바스와 부드러....",
+          "url": "https://blog.naver.com/trot-issue/224513621019",
+          "date": "2026-12-12",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "선릉역 퇴근 후 뭐 먹지? 분위기·주차·가성비 다 잡은 저녁·회식 ....",
+          "url": "https://blog.naver.com/terryent/224508643173",
+          "date": "2026-12-08",
+          "source": "naver-blog",
+          "signal": "conditional"
+        },
+        {
+          "title": "샥슈카가 대표인 강남역 트라가 빠에야, 몇 번 출구에서 가까울까?",
+          "url": "https://blog.naver.com/jjay_moment/224503543148",
+          "date": "2026-12-04",
+          "source": "naver-blog",
+          "signal": "mention"
+        }
+      ],
+      "photos": [],
+      "firstSeen": "2026-12-08",
+      "isSample": false,
+      "tags": [
+        "데이트",
+        "분위기",
+        "단체",
+        "뷰"
       ],
       "menus": []
     },
@@ -10172,102 +10365,6 @@
       "menus": []
     },
     {
-      "id": "k2107986253",
-      "name": "트라가 강남역점",
-      "region": "서울",
-      "area": "서초구 서초동",
-      "food": "양식",
-      "category": "양식",
-      "priceFor2": null,
-      "address": "서울 서초구 강남대로55길 24",
-      "lat": 37.4956721937845,
-      "lng": 127.025553386789,
-      "phone": "02-522-0133",
-      "sources": [
-        {
-          "provider": "kakao",
-          "label": "카카오맵 장소",
-          "url": "http://place.map.kakao.com/2107986253"
-        }
-      ],
-      "corkage": {
-        "status": "unknown",
-        "reviewSignal": "conditional",
-        "freeBottles": 1,
-        "drinkTypes": [
-          "와인"
-        ],
-        "extraFee": null,
-        "glassIce": null,
-        "minOrder": null,
-        "conditions": [],
-        "freeMentions": 21,
-        "paidMentions": 0,
-        "verifiedAt": null,
-        "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
-      },
-      "closure": {
-        "status": "ok",
-        "checkedAt": "2026-12-16",
-        "signals": []
-      },
-      "evidence": [
-        {
-          "title": "강남역 스페인요리 트라가 강남역점, 통통한 새우 감바스와 부드러....",
-          "url": "https://blog.naver.com/trot-issue/224513621019",
-          "date": "2026-12-12",
-          "source": "naver-blog",
-          "signal": "free"
-        },
-        {
-          "title": "선릉역 퇴근 후 뭐 먹지? 분위기·주차·가성비 다 잡은 저녁·회식 ....",
-          "url": "https://blog.naver.com/terryent/224508643173",
-          "date": "2026-12-08",
-          "source": "naver-blog",
-          "signal": "conditional"
-        },
-        {
-          "title": "샥슈카가 대표인 강남역 트라가 빠에야, 몇 번 출구에서 가까울까?",
-          "url": "https://blog.naver.com/jjay_moment/224503543148",
-          "date": "2026-12-04",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
-          "title": "강남역 맛집 트라가 | 빠에야·감바스·이베리코로 채운 2인 세트",
-          "url": "https://blog.naver.com/livingcollect/224473087791",
-          "date": "2026-11-11",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
-          "title": "[강남역] 데이트 소개팅 청모하기 좋은 스페인 음식 트라가 강남역....",
-          "url": "https://blog.naver.com/onesojutwobeer/224450102493",
-          "date": "2026-10-22",
-          "source": "naver-blog",
-          "signal": "free"
-        },
-        {
-          "title": "강남역 스페인 맛집 트라가 강남역점 후기, 뿔뽀랑 빠에야 콜키지프....",
-          "url": "https://blog.naver.com/nene_lifelog/224424002570",
-          "date": "2026-10-01",
-          "source": "naver-blog",
-          "signal": "free"
-        }
-      ],
-      "photos": [],
-      "firstSeen": "2026-12-08",
-      "isSample": false,
-      "tags": [
-        "데이트",
-        "분위기",
-        "단체",
-        "뷰"
-      ],
-      "menus": []
-    },
-    {
       "id": "k485089237",
       "name": "모토이시 분당야탑점",
       "region": "성남",
@@ -10406,7 +10503,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -10884,7 +10981,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -11753,14 +11850,21 @@
         "paidMentions": 1,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
+        {
+          "title": "맛집 다이센스시 한국본점｜사운즈한남 런치 사시미 스시 정식 후....",
+          "url": "https://blog.naver.com/clfgus527/224520745035",
+          "date": "2026-12-17",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
         {
           "title": "한남동 기념일 식사, 사운즈한남 다이센스시 디너 코스 솔직 후기",
           "url": "https://blog.naver.com/ddoong-i/224506754554",
@@ -11795,13 +11899,6 @@
           "date": "2026-11-18",
           "source": "naver-blog",
           "signal": "mention"
-        },
-        {
-          "title": "한남 맛집| <다이센 스시 한국본점> 사시미 스시 정식 후기 : 샤벳만 ....",
-          "url": "https://blog.naver.com/nuga-/224470728254",
-          "date": "2026-11-09",
-          "source": "naver-blog",
-          "signal": "conditional"
         }
       ],
       "photos": [],
@@ -13290,7 +13387,7 @@
         "paidMentions": 0,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -13483,7 +13580,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -13579,7 +13676,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -14154,7 +14251,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -18490,7 +18587,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -18866,7 +18963,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -22794,7 +22891,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -24101,6 +24198,106 @@
       "menus": []
     },
     {
+      "id": "k232126548",
+      "name": "무색",
+      "region": "서울",
+      "area": "성동구 성수동1가",
+      "food": "일식·이자카야",
+      "category": "술집 > 일본식주점",
+      "priceFor2": null,
+      "address": "서울 성동구 상원2길 1-10",
+      "lat": 37.5462037099842,
+      "lng": 127.04932843667186,
+      "phone": "010-3449-8662",
+      "sources": [
+        {
+          "provider": "kakao",
+          "label": "카카오맵 장소",
+          "url": "http://place.map.kakao.com/232126548"
+        }
+      ],
+      "corkage": {
+        "status": "disputed",
+        "reviewSignal": "mixed",
+        "freeBottles": null,
+        "drinkTypes": [
+          "와인",
+          "사케",
+          "위스키",
+          "소주·전통주",
+          "맥주"
+        ],
+        "extraFee": "후기상 3만원 언급",
+        "glassIce": null,
+        "minOrder": null,
+        "conditions": [],
+        "freeMentions": 5,
+        "paidMentions": 7,
+        "verifiedAt": null,
+        "verificationMethod": "review",
+        "reviewCheckedAt": "2026-12-18"
+      },
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-18",
+        "signals": []
+      },
+      "evidence": [
+        {
+          "title": "충무로핫플 필동중식 계형우셰프 전자방 필동점 베리베리탕수육 가....",
+          "url": "https://blog.naver.com/sunii2024/224447188593",
+          "date": "2026-10-20",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "[서울/성수] 뚝섬 국밥 맛집, 이응 | 잡내 없는 진한 돈사골 육수가 ....",
+          "url": "https://blog.naver.com/aeiou258/224365887281",
+          "date": "2026-08-02",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "성수 데이트 맛집! 분위기 좋은 이자카야 무색 솔직 후기",
+          "url": "https://blog.naver.com/hm12-29/224364397799",
+          "date": "2026-08-01",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "[성수/와인] 와인과 아이스크림? '와아' 후기 (루프탑 와인바)",
+          "url": "https://blog.naver.com/hanyoung0-0/224323260591",
+          "date": "2026-06-22",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "휴대용 와인가방 찾다가 정착한 와인 콜키지백, 모이빈 MOIVIN (한 달 ....",
+          "url": "https://blog.naver.com/alvvvays/224248605860",
+          "date": "2026-04-11",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "성수동데이트맛집 스시도쿠 더성수 후기 | 분위기 좋은 성수 스시 ....",
+          "url": "https://blog.naver.com/donggreee/224227503354",
+          "date": "2026-03-24",
+          "source": "naver-blog",
+          "signal": "free"
+        }
+      ],
+      "photos": [],
+      "firstSeen": "2026-11-25",
+      "isSample": false,
+      "tags": [
+        "데이트",
+        "분위기",
+        "단체",
+        "뷰"
+      ],
+      "menus": []
+    },
+    {
       "id": "k281372936",
       "name": "울랄라횟집",
       "region": "서울",
@@ -24286,6 +24483,95 @@
         "분위기",
         "단체"
       ],
+      "menus": []
+    },
+    {
+      "id": "k780643029",
+      "name": "무뚝 이태원점",
+      "region": "서울",
+      "area": "용산구 이태원동",
+      "food": "고기",
+      "category": "한식 > 육류,고기",
+      "priceFor2": null,
+      "address": "서울 용산구 녹사평대로 174-4",
+      "lat": 37.5336877937021,
+      "lng": 126.98894504471,
+      "phone": "02-2038-4444",
+      "sources": [
+        {
+          "provider": "kakao",
+          "label": "카카오맵 장소",
+          "url": "http://place.map.kakao.com/780643029"
+        }
+      ],
+      "corkage": {
+        "status": "unknown",
+        "reviewSignal": "free",
+        "freeBottles": null,
+        "drinkTypes": [],
+        "extraFee": null,
+        "glassIce": null,
+        "minOrder": null,
+        "conditions": [],
+        "freeMentions": 5,
+        "paidMentions": 0,
+        "verifiedAt": null,
+        "verificationMethod": "review",
+        "reviewCheckedAt": "2026-12-18"
+      },
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-18",
+        "signals": []
+      },
+      "evidence": [
+        {
+          "title": "용산 맛집 고깃집 무뚝 이태원점, 구워주는 콜키지 프리 고기집 용....",
+          "url": "https://blog.naver.com/ming-latte/224520015240",
+          "date": "2026-12-18",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "[이태원 고깃집] 무뚝 이태원점｜녹사평역 맛집 직접 구워주는 한돈....",
+          "url": "https://blog.naver.com/pse668/224521006903",
+          "date": "2026-12-18",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "녹사평역 이태원 고깃집 무뚝 이태원점, 한돈 구이 18,000원부터",
+          "url": "https://blog.naver.com/jjongwoo777/224520220772",
+          "date": "2026-12-17",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "용산 이태원 맛집 고깃집 무뚝 콜키지프리 그릴링서비스까지",
+          "url": "https://blog.naver.com/bluesun8001/224518390883",
+          "date": "2026-12-16",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "이태원 맛집 무뚝, 아이와 둘이 오돌삼겹살 먹고 온 후기! 직원이 직....",
+          "url": "https://blog.naver.com/ymr000128/224515695165",
+          "date": "2026-12-14",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "무뚝 이태원점ㅣ이태원 맛집 고깃집에서 즐긴 이색 말차갈비 후기",
+          "url": "https://blog.naver.com/hwhl2/224513452837",
+          "date": "2026-12-12",
+          "source": "naver-blog",
+          "signal": "mention"
+        }
+      ],
+      "photos": [],
+      "firstSeen": "2026-11-28",
+      "isSample": false,
+      "tags": [],
       "menus": []
     },
     {
@@ -24572,6 +24858,101 @@
       "menus": []
     },
     {
+      "id": "k1453108988",
+      "name": "마그넷",
+      "region": "서울",
+      "area": "종로구 내자동",
+      "food": "양식",
+      "category": "술집 > 와인바",
+      "priceFor2": null,
+      "address": "서울 종로구 사직로12길 19-12",
+      "lat": 37.5752379643879,
+      "lng": 126.971401449901,
+      "phone": "070-8831-7525",
+      "sources": [
+        {
+          "provider": "kakao",
+          "label": "카카오맵 장소",
+          "url": "http://place.map.kakao.com/1453108988"
+        }
+      ],
+      "corkage": {
+        "status": "disputed",
+        "reviewSignal": "mixed",
+        "freeBottles": null,
+        "drinkTypes": [
+          "와인",
+          "위스키"
+        ],
+        "extraFee": "후기상 3만원 언급",
+        "glassIce": null,
+        "minOrder": null,
+        "conditions": [],
+        "freeMentions": 5,
+        "paidMentions": 6,
+        "verifiedAt": null,
+        "verificationMethod": "review",
+        "reviewCheckedAt": "2026-12-18"
+      },
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-18",
+        "signals": []
+      },
+      "evidence": [
+        {
+          "title": "서촌 나들이 | 환승연애 4 양식 맛집 [마그넷]",
+          "url": "https://blog.naver.com/mun5210/224463288779",
+          "date": "2026-11-03",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "(경복궁역 와인바) 캐치테이블 예약 가능한 분위기 좋은 서촌 와인....",
+          "url": "https://blog.naver.com/hspss5/224435707362",
+          "date": "2026-10-08",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "서촌 맛집 마그넷ㅣ생일파티장소 모임장소추천 기념일맛집 내돈내....",
+          "url": "https://blog.naver.com/smiling_love/224351444324",
+          "date": "2026-07-20",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "26.4.1(수)-내자동 카페 맛집",
+          "url": "https://blog.naver.com/mrrezzo/224239528097",
+          "date": "2026-04-03",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "로얄캐리비안 크루즈 5박 6일 여행 ② :: 크루즈 준비물 리스트, 크루....",
+          "url": "https://blog.naver.com/magnoliapril/224111197120",
+          "date": "2025-12-16",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "서촌 데이트 추천 | 마그넷 서촌 솔직 후기",
+          "url": "https://blog.naver.com/disaw1011/224106454285",
+          "date": "2025-12-11",
+          "source": "naver-blog",
+          "signal": "paid"
+        }
+      ],
+      "photos": [],
+      "firstSeen": "2026-11-25",
+      "isSample": false,
+      "tags": [
+        "데이트",
+        "분위기"
+      ],
+      "menus": []
+    },
+    {
       "id": "k1591811504",
       "name": "논샬랑라운지",
       "region": "수원",
@@ -24786,7 +25167,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -24874,7 +25255,7 @@
         "paidMentions": 0,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -25600,22 +25981,22 @@
       "menus": []
     },
     {
-      "id": "k467436206",
-      "name": "8번대물집",
+      "id": "k228613367",
+      "name": "심퍼티쿠시 여의도점",
       "region": "서울",
       "area": "영등포구 여의도동",
-      "food": "회·해산물",
-      "category": "한식 > 해물,생선 > 회",
+      "food": "양식",
+      "category": "양식",
       "priceFor2": null,
-      "address": "서울 영등포구 의사당대로 38",
-      "lat": 37.5252530327215,
-      "lng": 126.918627230644,
-      "phone": "0507-143-5671",
+      "address": "서울 영등포구 의사당대로 96",
+      "lat": 37.521363640441,
+      "lng": 126.923009269574,
+      "phone": "070-4757-6356",
       "sources": [
         {
           "provider": "kakao",
           "label": "카카오맵 장소",
-          "url": "http://place.map.kakao.com/467436206"
+          "url": "http://place.map.kakao.com/228613367"
         }
       ],
       "corkage": {
@@ -25623,75 +26004,74 @@
         "reviewSignal": "mixed",
         "freeBottles": null,
         "drinkTypes": [
-          "와인",
-          "사케",
-          "위스키",
-          "소주·전통주",
-          "맥주"
+          "와인"
         ],
-        "extraFee": "후기상 30,000원 언급",
+        "extraFee": "후기상 2만원 언급",
         "glassIce": null,
         "minOrder": null,
         "conditions": [],
         "freeMentions": 4,
-        "paidMentions": 15,
+        "paidMentions": 13,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-16",
+        "checkedAt": "2026-12-12",
         "signals": []
       },
       "evidence": [
         {
-          "title": "「여의도 8번대물집｜숙성 대광어·대물 뽈락구이에 위스키 콜키지,....",
-          "url": "https://blog.naver.com/an_stay/224508545193",
-          "date": "2026-12-08",
-          "source": "naver-blog",
-          "signal": "paid"
-        },
-        {
-          "title": "강민경 광어소금김밥 압구정 횟집 대물섬| 제철방어회 돌판짜파게....",
-          "url": "https://blog.naver.com/fidelity22/224497547519",
-          "date": "2026-11-30",
-          "source": "naver-blog",
-          "signal": "paid"
-        },
-        {
-          "title": "[모음집] 회친자의 맛집기록 : 내돈내먹 횟집 모음 (2)",
-          "url": "https://blog.naver.com/muzzstory/224490042892",
-          "date": "2026-11-24",
+          "title": "감사할게 많아지는 생일주간.",
+          "url": "https://blog.naver.com/kimgappu/224515366702",
+          "date": "2026-12-14",
           "source": "naver-blog",
           "signal": "mention"
         },
         {
-          "title": "[8번대물집]영등포구 여의도동 국회의사당 여의도 공원 - 숙성대광....",
-          "url": "https://blog.naver.com/ccl2466/224484710843",
-          "date": "2026-11-20",
-          "source": "naver-blog",
-          "signal": "paid"
-        },
-        {
-          "title": "8번대물집 1%대광어숙성회와 소금김밥, 동해 통오징어찜 솔직후기",
-          "url": "https://blog.naver.com/asdfqwer123650/224461990440",
-          "date": "2026-11-02",
-          "source": "naver-blog",
-          "signal": "paid"
-        },
-        {
-          "title": "국회의사당 횟집 8번대물집 대광어 대광어 소금김밥 숙성회 맛집",
-          "url": "https://blog.naver.com/tkdwjd04/224457551970",
-          "date": "2026-10-29",
+          "title": "압구정로데오 연말모임장소 코타바이뎐 룸 디너 후기",
+          "url": "https://blog.naver.com/mjmommom/224513001685",
+          "date": "2026-12-12",
           "source": "naver-blog",
           "signal": "mention"
+        },
+        {
+          "title": "[서울] 여의도 연말모임 신년모임 청모 장소 추천 <심퍼티쿠시 여의....",
+          "url": "https://blog.naver.com/328joy/224512663035",
+          "date": "2026-12-11",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "여의도 심퍼티쿠시 내돈내산 솔직후기 | 주말 저녁 웨이팅, 떡볶이, ....",
+          "url": "https://blog.naver.com/myadorablelife/224506885002",
+          "date": "2026-12-07",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "여의도 직장인 점심 10곳 | 여의도역·IFC몰·샛강 맛집 추천",
+          "url": "https://blog.naver.com/jimin9923/224503666748",
+          "date": "2026-12-04",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "12월 청첩장 모임 장소: 청모 후기 796편에서 동네별로 많이 나온 곳",
+          "url": "https://blog.naver.com/uliveone/224504448410",
+          "date": "2026-12-04",
+          "source": "naver-blog",
+          "signal": "free"
         }
       ],
       "photos": [],
       "firstSeen": "2026-11-25",
       "isSample": false,
       "tags": [
+        "데이트",
+        "분위기",
+        "룸",
         "주차",
         "단체"
       ],
@@ -26271,7 +26651,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -26432,7 +26812,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -26709,7 +27089,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -28396,103 +28776,6 @@
       "menus": []
     },
     {
-      "id": "k228613367",
-      "name": "심퍼티쿠시 여의도점",
-      "region": "서울",
-      "area": "영등포구 여의도동",
-      "food": "양식",
-      "category": "양식",
-      "priceFor2": null,
-      "address": "서울 영등포구 의사당대로 96",
-      "lat": 37.521363640441,
-      "lng": 126.923009269574,
-      "phone": "070-4757-6356",
-      "sources": [
-        {
-          "provider": "kakao",
-          "label": "카카오맵 장소",
-          "url": "http://place.map.kakao.com/228613367"
-        }
-      ],
-      "corkage": {
-        "status": "disputed",
-        "reviewSignal": "mixed",
-        "freeBottles": null,
-        "drinkTypes": [
-          "와인"
-        ],
-        "extraFee": "후기상 2만원 언급",
-        "glassIce": null,
-        "minOrder": null,
-        "conditions": [],
-        "freeMentions": 3,
-        "paidMentions": 13,
-        "verifiedAt": null,
-        "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
-      },
-      "closure": {
-        "status": "ok",
-        "checkedAt": "2026-12-12",
-        "signals": []
-      },
-      "evidence": [
-        {
-          "title": "압구정로데오 연말모임장소 코타바이뎐 룸 디너 후기",
-          "url": "https://blog.naver.com/mjmommom/224513001685",
-          "date": "2026-12-12",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
-          "title": "[서울] 여의도 연말모임 신년모임 청모 장소 추천 <심퍼티쿠시 여의....",
-          "url": "https://blog.naver.com/328joy/224512663035",
-          "date": "2026-12-11",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
-          "title": "여의도 심퍼티쿠시 내돈내산 솔직후기 | 주말 저녁 웨이팅, 떡볶이, ....",
-          "url": "https://blog.naver.com/myadorablelife/224506885002",
-          "date": "2026-12-07",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
-          "title": "여의도 직장인 점심 10곳 | 여의도역·IFC몰·샛강 맛집 추천",
-          "url": "https://blog.naver.com/jimin9923/224503666748",
-          "date": "2026-12-04",
-          "source": "naver-blog",
-          "signal": "paid"
-        },
-        {
-          "title": "12월 청첩장 모임 장소: 청모 후기 796편에서 동네별로 많이 나온 곳",
-          "url": "https://blog.naver.com/uliveone/224504448410",
-          "date": "2026-12-04",
-          "source": "naver-blog",
-          "signal": "free"
-        },
-        {
-          "title": "여의도 TP타워 맛집 데이트 모임하기좋은 와인바 <심퍼티쿠시 여의....",
-          "url": "https://blog.naver.com/ricolife/224492822378",
-          "date": "2026-11-26",
-          "source": "naver-blog",
-          "signal": "mention"
-        }
-      ],
-      "photos": [],
-      "firstSeen": "2026-11-25",
-      "isSample": false,
-      "tags": [
-        "데이트",
-        "분위기",
-        "룸",
-        "주차",
-        "단체"
-      ],
-      "menus": []
-    },
-    {
       "id": "k279490770",
       "name": "까사생갈비",
       "region": "서울",
@@ -28620,10 +28903,10 @@
         "minOrder": null,
         "conditions": [],
         "freeMentions": 3,
-        "paidMentions": 7,
+        "paidMentions": 6,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -28632,11 +28915,11 @@
       },
       "evidence": [
         {
-          "title": "광주 용봉동 참숯 닭구이 맛집 오야토리",
-          "url": "https://blog.naver.com/woori_spoon/224511964941",
-          "date": "2026-12-11",
+          "title": "을지로맛집 을지백탄뼈구이, 매콤한 뼈구이와 바삭한 감자전 대강....",
+          "url": "https://blog.naver.com/limsyriacus/224515841680",
+          "date": "2026-12-15",
           "source": "naver-blog",
-          "signal": "paid"
+          "signal": "mention"
         },
         {
           "title": "줄서서 먹는 을지로 맛집 산청숯불가든, 웨이팅 메뉴 가격 내돈내산....",
@@ -28679,6 +28962,104 @@
       "isSample": false,
       "tags": [
         "분위기",
+        "주차",
+        "단체"
+      ],
+      "menus": []
+    },
+    {
+      "id": "k467436206",
+      "name": "8번대물집",
+      "region": "서울",
+      "area": "영등포구 여의도동",
+      "food": "회·해산물",
+      "category": "한식 > 해물,생선 > 회",
+      "priceFor2": null,
+      "address": "서울 영등포구 의사당대로 38",
+      "lat": 37.5252530327215,
+      "lng": 126.918627230644,
+      "phone": "0507-143-5671",
+      "sources": [
+        {
+          "provider": "kakao",
+          "label": "카카오맵 장소",
+          "url": "http://place.map.kakao.com/467436206"
+        }
+      ],
+      "corkage": {
+        "status": "disputed",
+        "reviewSignal": "mixed",
+        "freeBottles": null,
+        "drinkTypes": [
+          "와인",
+          "사케",
+          "위스키",
+          "소주·전통주",
+          "맥주"
+        ],
+        "extraFee": "후기상 30,000원 언급",
+        "glassIce": null,
+        "minOrder": null,
+        "conditions": [],
+        "freeMentions": 3,
+        "paidMentions": 15,
+        "verifiedAt": null,
+        "verificationMethod": "review",
+        "reviewCheckedAt": "2026-12-18"
+      },
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-16",
+        "signals": []
+      },
+      "evidence": [
+        {
+          "title": "여의도 숙성회 맛집 '8번대물집', 방어사시미와 소금김밥 내돈내산 ....",
+          "url": "https://blog.naver.com/xlru7i/224519029207",
+          "date": "2026-12-16",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "여의도동 횟집 8번대물집 방어 숙성회 소금김밥 조합 미침",
+          "url": "https://blog.naver.com/l_s_stellae/224514451319",
+          "date": "2026-12-14",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "「여의도 8번대물집｜숙성 대광어·대물 뽈락구이에 위스키 콜키지,....",
+          "url": "https://blog.naver.com/an_stay/224508545193",
+          "date": "2026-12-08",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "강민경 광어소금김밥 압구정 횟집 대물섬| 제철방어회 돌판짜파게....",
+          "url": "https://blog.naver.com/fidelity22/224497547519",
+          "date": "2026-11-30",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "[모음집] 회친자의 맛집기록 : 내돈내먹 횟집 모음 (2)",
+          "url": "https://blog.naver.com/muzzstory/224490042892",
+          "date": "2026-11-24",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "[8번대물집]영등포구 여의도동 국회의사당 여의도 공원 - 숙성대광....",
+          "url": "https://blog.naver.com/ccl2466/224484710843",
+          "date": "2026-11-20",
+          "source": "naver-blog",
+          "signal": "paid"
+        }
+      ],
+      "photos": [],
+      "firstSeen": "2026-11-25",
+      "isSample": false,
+      "tags": [
         "주차",
         "단체"
       ],
@@ -28810,10 +29191,10 @@
         "minOrder": null,
         "conditions": [],
         "freeMentions": 3,
-        "paidMentions": 17,
+        "paidMentions": 18,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -28821,6 +29202,20 @@
         "signals": []
       },
       "evidence": [
+        {
+          "title": "성수역 연말 크리스마스 분위기 맛집 :: 대형 트리가 있는 심퍼티쿠....",
+          "url": "https://blog.naver.com/yoo_n99/224520975226",
+          "date": "2026-12-18",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "심퍼티쿠시 성수점 메뉴 가격·주차 ｜ 크리스마스 트리 예쁜 성수 ....",
+          "url": "https://blog.naver.com/applejuyeon/224518938271",
+          "date": "2026-12-17",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
         {
           "title": "성수 연말 데이트 맛집 심퍼티쿠시 성수점 메뉴 예약 주차 가이드",
           "url": "https://blog.naver.com/urang22/224508689486",
@@ -28848,20 +29243,6 @@
           "date": "2026-12-03",
           "source": "naver-blog",
           "signal": "paid"
-        },
-        {
-          "title": "성수 심퍼티쿠시 성수점 3인 프리미엄 세트 랍스터 비스큐 로제 파....",
-          "url": "https://blog.naver.com/hanip_record/224501301120",
-          "date": "2026-12-02",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
-          "title": "구의 이스트폴 맛집 연말 데이트 추천 심퍼티쿠시 이스트폴점",
-          "url": "https://blog.naver.com/ek_328/224500348721",
-          "date": "2026-12-01",
-          "source": "naver-blog",
-          "signal": "mention"
         }
       ],
       "photos": [],
@@ -29287,7 +29668,7 @@
         "paidMentions": 0,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "unknown",
@@ -29635,7 +30016,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -29945,7 +30326,7 @@
         "paidMentions": 2,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -30181,6 +30562,105 @@
         "데이트",
         "분위기",
         "단체"
+      ],
+      "menus": []
+    },
+    {
+      "id": "k1851649822",
+      "name": "미키스시 성수본점",
+      "region": "서울",
+      "area": "성동구 성수동2가",
+      "food": "일식·이자카야",
+      "category": "일식 > 초밥,롤",
+      "priceFor2": null,
+      "address": "서울 성동구 연무장9길 8-1",
+      "lat": 37.54290753779547,
+      "lng": 127.05609402885304,
+      "phone": "02-6212-0171",
+      "sources": [
+        {
+          "provider": "kakao",
+          "label": "카카오맵 장소",
+          "url": "http://place.map.kakao.com/1851649822"
+        }
+      ],
+      "corkage": {
+        "status": "disputed",
+        "reviewSignal": "mixed",
+        "freeBottles": null,
+        "drinkTypes": [
+          "와인",
+          "사케",
+          "위스키",
+          "소주·전통주"
+        ],
+        "extraFee": null,
+        "glassIce": null,
+        "minOrder": null,
+        "conditions": [],
+        "freeMentions": 3,
+        "paidMentions": 13,
+        "verifiedAt": null,
+        "verificationMethod": "review",
+        "reviewCheckedAt": "2026-12-18"
+      },
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-18",
+        "signals": []
+      },
+      "evidence": [
+        {
+          "title": "성수동 초밥 맛집 미키스시 성수 제철 횟감을 저온 숙성해 만든 스....",
+          "url": "https://blog.naver.com/shinycaptain/224521017102",
+          "date": "2026-12-18",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "성수역 초밥 스시 맛집 미키스시 | 벤또스시 후기 (성수동 데이트, ....",
+          "url": "https://blog.naver.com/dnlskdus2/224515901762",
+          "date": "2026-12-14",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "성수동 초밥 스시 미키스시 성수 데이트 방문 후기 신라호텔 출신 ....",
+          "url": "https://blog.naver.com/rofla1616/224449477640",
+          "date": "2026-10-21",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "[성동구/성수] 성수동 초밥 맛집 \"미키스시\"",
+          "url": "https://blog.naver.com/max9871/224424160582",
+          "date": "2026-09-28",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "성수동초밥 맛집 미키스시에서 일본 감성여행 하고왔어요!",
+          "url": "https://blog.naver.com/07_889/224421080053",
+          "date": "2026-09-23",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "[미키스시] 성수역 초밥 / 성수 데이트 / 성수동 스시",
+          "url": "https://blog.naver.com/heelifelike/224372975255",
+          "date": "2026-08-09",
+          "source": "naver-blog",
+          "signal": "paid"
+        }
+      ],
+      "photos": [],
+      "firstSeen": "2026-11-25",
+      "isSample": false,
+      "tags": [
+        "데이트",
+        "분위기",
+        "단체",
+        "뷰"
       ],
       "menus": []
     },
@@ -30733,10 +31213,10 @@
         "minOrder": null,
         "conditions": [],
         "freeMentions": 2,
-        "paidMentions": 1,
+        "paidMentions": 0,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "unknown",
@@ -30766,13 +31246,6 @@
           "date": "2025-12-31",
           "source": "naver-blog",
           "signal": "mention"
-        },
-        {
-          "title": "역삼 와인과 한식의 조화, 와인주막 차차 역삼점",
-          "url": "https://blog.naver.com/petitbaiser/221881312283",
-          "date": "2020-03-30",
-          "source": "naver-blog",
-          "signal": "paid"
         },
         {
           "title": "와인 코르크차지(콜키지) 가능한 식당 목록",
@@ -32435,7 +32908,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -33255,7 +33728,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -33851,10 +34324,10 @@
         "minOrder": null,
         "conditions": [],
         "freeMentions": 2,
-        "paidMentions": 8,
+        "paidMentions": 9,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -34010,7 +34483,7 @@
         "paidMentions": 0,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -34036,13 +34509,6 @@
           "title": "소보로 곱창 호사양곱창 산성역 곱창 맛집",
           "url": "https://blog.naver.com/daisy08/224381310058",
           "date": "2026-08-17",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
-          "title": "산성역 한우곱창구이 소보로곱창 호사양곱창 성남점 포레스티아 산....",
-          "url": "https://blog.naver.com/summer__33/224252984406",
-          "date": "2026-04-17",
           "source": "naver-blog",
           "signal": "mention"
         },
@@ -34828,6 +35294,102 @@
       "menus": []
     },
     {
+      "id": "k2016500444",
+      "name": "정글수산 이태원본점",
+      "region": "서울",
+      "area": "용산구 이태원동",
+      "food": "회·해산물",
+      "category": "한식 > 해물,생선 > 회",
+      "priceFor2": null,
+      "address": "서울 용산구 이태원로 164-1",
+      "lat": 37.53402773736886,
+      "lng": 126.99229849326741,
+      "phone": "070-4032-6599",
+      "sources": [
+        {
+          "provider": "kakao",
+          "label": "카카오맵 장소",
+          "url": "http://place.map.kakao.com/2016500444"
+        }
+      ],
+      "corkage": {
+        "status": "unknown",
+        "reviewSignal": "free",
+        "freeBottles": null,
+        "drinkTypes": [
+          "와인"
+        ],
+        "extraFee": null,
+        "glassIce": null,
+        "minOrder": null,
+        "conditions": [],
+        "freeMentions": 2,
+        "paidMentions": 1,
+        "verifiedAt": null,
+        "verificationMethod": "review",
+        "reviewCheckedAt": "2026-12-18"
+      },
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-18",
+        "signals": []
+      },
+      "evidence": [
+        {
+          "title": "이태원 와인바 제이크, 연말 분위기 낭낭한 크리스마스 데이트 장소....",
+          "url": "https://blog.naver.com/am_i_m/224520362221",
+          "date": "2026-12-17",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "계란한판을 향해서",
+          "url": "https://blog.naver.com/joseph990727/224515857965",
+          "date": "2026-12-14",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "이태원와인바 |  이태원제이크 와인도 음식도 분위기도 너무좋았던",
+          "url": "https://blog.naver.com/ssongvely79/224338578382",
+          "date": "2026-07-06",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "이태원 와인바 l 특별한 날 분위기 즐기기 좋은 데이트코스 제이크",
+          "url": "https://blog.naver.com/henaring_/224303039319",
+          "date": "2026-06-01",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "이태원횟집 정글수산｜제철 숙성회를 즐길수 있는 이태원 해산물 ....",
+          "url": "https://blog.naver.com/wkduddl78/224105629634",
+          "date": "2025-12-11",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "이태원 냉삼 쭈꾸미 맛집 야장 고기집 이태원회관",
+          "url": "https://blog.naver.com/goodluck3827/224058498350",
+          "date": "2025-10-30",
+          "source": "naver-blog",
+          "signal": "mention"
+        }
+      ],
+      "photos": [],
+      "firstSeen": "2026-11-25",
+      "isSample": false,
+      "tags": [
+        "데이트",
+        "주차",
+        "단체",
+        "뷰"
+      ],
+      "menus": []
+    },
+    {
       "id": "k2088172966",
       "name": "산청숯불가든 을지로",
       "region": "서울",
@@ -34955,7 +35517,7 @@
         "paidMentions": 0,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -35110,7 +35672,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": [
           "최근 1년 반 동안 블로그 후기 없음"
         ]
@@ -35716,7 +36278,7 @@
         "paidMentions": 0,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -35724,6 +36286,13 @@
         "signals": []
       },
       "evidence": [
+        {
+          "title": "합정역 맛집 야키토리 잔잔 합정점 모둠꼬치 오꼬노미야끼 하이볼 2....",
+          "url": "https://blog.naver.com/gkdlrmfo123/224516752528",
+          "date": "2026-12-15",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
         {
           "title": "[마포/합정역 맛집] 깔끔한 일본정식으로 연말모임, 청첩장모임으로....",
           "url": "https://blog.naver.com/vbn02511/224511279001",
@@ -36735,7 +37304,7 @@
         "paidMentions": 0,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "unknown",
@@ -37178,7 +37747,7 @@
         "paidMentions": 0,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "unknown",
@@ -38980,7 +39549,7 @@
         "paidMentions": 0,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -39240,7 +39809,7 @@
         "paidMentions": 1,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -39248,6 +39817,13 @@
         "signals": []
       },
       "evidence": [
+        {
+          "title": "[모란 이자카야 잔잔] 성남 술집 송년회 추천 방어 마늘 초밥, 파스....",
+          "url": "https://blog.naver.com/naring1001/224521276536",
+          "date": "2026-12-18",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
         {
           "title": "[서현역맛집] 보쌈 칼국수 533보쌈 서현칼국수 [ 콜키지 프리]",
           "url": "https://blog.naver.com/ejongeun81/224502223095",
@@ -39280,13 +39856,6 @@
           "title": "[모란역 룸 술집 추천] 분위기 미쳤던 모란 이자카야 잔잔",
           "url": "https://blog.naver.com/pororo96_/224294036205",
           "date": "2026-05-23",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
-          "title": "모란역 이자카야 꼬치구이가 맛있는 룸 단체 모임으로 좋은 이자카....",
-          "url": "https://blog.naver.com/heehee_715/224190620334",
-          "date": "2026-02-21",
           "source": "naver-blog",
           "signal": "mention"
         }
@@ -39809,9 +40378,10 @@
         "reviewSignal": "paid",
         "freeBottles": null,
         "drinkTypes": [
+          "와인",
           "사케"
         ],
-        "extraFee": null,
+        "extraFee": "후기상 20,000원 언급",
         "glassIce": null,
         "minOrder": null,
         "conditions": [],
@@ -39819,7 +40389,7 @@
         "paidMentions": 4,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "unknown",
@@ -39828,9 +40398,16 @@
       },
       "evidence": [
         {
-          "title": "잠실 송파 연말 단체 모임 장소 추천 6곳｜잠실새내 룸 식당·단체석....",
-          "url": "https://blog.naver.com/study777_/224510780833",
-          "date": "2026-12-10",
+          "title": "잠실새내 숙성회 무한리필 물고기자리 잠실점 | 42,000원 코스 연말 ....",
+          "url": "https://blog.naver.com/marco0113/224510445977",
+          "date": "2026-12-16",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "잠실새내 물고기자리 숙성회 무한리필 내돈내산 솔직후기 | 1인 42,00....",
+          "url": "https://blog.naver.com/lcb7810/224516685843",
+          "date": "2026-12-15",
           "source": "naver-blog",
           "signal": "mention"
         },
@@ -39842,6 +40419,13 @@
           "signal": "mention"
         },
         {
+          "title": "[잠실새내 맛집] 내돈내산 고기집 '옥돈클라식' 솔직후기, 현지인이 ....",
+          "url": "https://blog.naver.com/lcb7810/224494318459",
+          "date": "2026-11-27",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
           "title": "물고기자리 횟집 동탄 후기 – 활숙성회 룸 구성과 1인 가격대 정리",
           "url": "https://blog.naver.com/corgisky/224477854806",
           "date": "2026-11-17",
@@ -39849,25 +40433,11 @@
           "signal": "mention"
         },
         {
-          "title": "물고기자리 잠실점 숙성회 무한리필 퀄리티 좋은데?",
-          "url": "https://blog.naver.com/tact_1663/224399914533",
-          "date": "2026-09-03",
-          "source": "naver-blog",
-          "signal": "paid"
-        },
-        {
           "title": "세 번째 방문 물고기자리 구로디지털점 숙성회 무한리필 구디 맛집 ....",
           "url": "https://blog.naver.com/raranotes/224392126692",
           "date": "2026-08-27",
           "source": "naver-blog",
           "signal": "paid"
-        },
-        {
-          "title": "[가락시장 맛집] 리필 가능한 모둠 숙성회 코스 ‘물고기자리’ 히....",
-          "url": "https://blog.naver.com/chaechaeny/224371476112",
-          "date": "2026-08-07",
-          "source": "naver-blog",
-          "signal": "mention"
         }
       ],
       "photos": [],
@@ -40502,7 +41072,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -41550,7 +42120,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -41819,10 +42389,10 @@
         "minOrder": null,
         "conditions": [],
         "freeMentions": 0,
-        "paidMentions": 5,
+        "paidMentions": 6,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "unknown",
@@ -42297,7 +42867,7 @@
         "paidMentions": 2,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -43130,7 +43700,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -43731,7 +44301,7 @@
         "paidMentions": 7,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "unknown",
@@ -44118,7 +44688,7 @@
         "paidMentions": 2,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -44302,7 +44872,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -44395,7 +44965,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -44809,7 +45379,7 @@
         "paidMentions": 0,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-07"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -44877,7 +45447,7 @@
         "paidMentions": 1,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -45301,7 +45871,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-11",
+        "checkedAt": "2026-12-18",
         "signals": []
       },
       "evidence": [
@@ -46868,7 +47438,7 @@
         "paidMentions": 3,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "unknown",
@@ -46891,13 +47461,6 @@
           "signal": "paid"
         },
         {
-          "title": "수원 망포역 맛집 무한리필 숙성회가 맛있는 횟집 물고기자리",
-          "url": "https://blog.naver.com/sul_jae/224071906052",
-          "date": "2025-11-11",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
           "title": "경고 정자역 '물고기자리 ' 한 번 가면 다른 숙성회는 쳐다도 못 봅....",
           "url": "https://blog.naver.com/kevin_guchil/224049742839",
           "date": "2025-10-22",
@@ -46917,13 +47480,19 @@
           "date": "2025-04-18",
           "source": "naver-blog",
           "signal": "mention"
+        },
+        {
+          "title": "수원 물고기자리 배 터지게 먹고 온 영통 무한리필 숙성회 맛집",
+          "url": "https://blog.naver.com/matalmott/223710285318",
+          "date": "2024-12-31",
+          "source": "naver-blog",
+          "signal": "paid"
         }
       ],
       "photos": [],
       "firstSeen": "2026-11-25",
       "isSample": false,
       "tags": [
-        "룸",
         "단체"
       ],
       "menus": []
@@ -47309,7 +47878,7 @@
         "paidMentions": 4,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-13"
+        "reviewCheckedAt": "2026-12-18"
       },
       "closure": {
         "status": "ok",
@@ -47328,13 +47897,6 @@
           "title": "서울 성수 와인바 분위기 맛집 위하우스 내추럴 와인 추천",
           "url": "https://blog.naver.com/gilu333/224498845217",
           "date": "2026-11-30",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
-          "title": "[성수 와인바 추천] 뚝섬역 7번 출구 도보 1분, 1인석부터 대관까지 ....",
-          "url": "https://blog.naver.com/wssj1014/224494249818",
-          "date": "2026-11-27",
           "source": "naver-blog",
           "signal": "mention"
         },
