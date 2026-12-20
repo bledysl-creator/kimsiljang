@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "source": "네이버 블로그·지역 검색(NAVER API HUB), 카카오 로컬 API 자동 수집 · 블로그는 제목/링크/날짜만",
   "lastRun": {
     "status": "success",
-    "startedAt": "2026-12-19T01:04:33.806Z",
-    "finishedAt": "2026-12-19T01:13:26.180Z",
-    "count": 531,
+    "startedAt": "2026-12-20T00:36:23.516Z",
+    "finishedAt": "2026-12-20T00:40:59.068Z",
+    "count": 534,
     "error": null
   },
-  "lastSuccessAt": "2026-12-19",
+  "lastSuccessAt": "2026-12-20",
   "restaurants": [
     {
       "id": "k1139279291",
@@ -695,7 +695,7 @@
       "region": "성남",
       "area": "분당구 정자동",
       "food": "일식·이자카야",
-      "category": "술집 > 일본식주점",
+      "category": "일식",
       "priceFor2": null,
       "address": "경기 성남시 분당구 성남대로331번길 13",
       "lat": 37.3652861012398,
@@ -1708,7 +1708,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       },
       "evidence": [
@@ -3155,7 +3155,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       },
       "evidence": [
@@ -3788,102 +3788,6 @@
         "데이트",
         "단체",
         "늦게까지"
-      ],
-      "menus": []
-    },
-    {
-      "id": "k285123029",
-      "name": "도요스",
-      "region": "서울",
-      "area": "송파구 삼전동",
-      "food": "일식·이자카야",
-      "category": "일식 > 초밥,롤",
-      "priceFor2": null,
-      "address": "서울 송파구 삼전로12길 6",
-      "lat": 37.5063612456609,
-      "lng": 127.090649012201,
-      "phone": "",
-      "sources": [
-        {
-          "provider": "kakao",
-          "label": "카카오맵 장소",
-          "url": "http://place.map.kakao.com/285123029"
-        }
-      ],
-      "corkage": {
-        "status": "unknown",
-        "reviewSignal": "conditional",
-        "freeBottles": 1,
-        "drinkTypes": [
-          "와인",
-          "사케",
-          "소주·전통주",
-          "맥주"
-        ],
-        "extraFee": null,
-        "glassIce": null,
-        "minOrder": null,
-        "conditions": [],
-        "freeMentions": 30,
-        "paidMentions": 1,
-        "verifiedAt": null,
-        "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-11"
-      },
-      "closure": {
-        "status": "ok",
-        "checkedAt": "2026-12-16",
-        "signals": []
-      },
-      "evidence": [
-        {
-          "title": "[삼전역 오마카세] 도요스 | 일요일에도 여는 5.8만 원 디너, 콜키지 ....",
-          "url": "https://blog.naver.com/kje20000/224488118944",
-          "date": "2026-11-23",
-          "source": "naver-blog",
-          "signal": "conditional"
-        },
-        {
-          "title": "[삼전] 가성비 최고중 한 곳의 엔트리 오마카세 \"도요스\"",
-          "url": "https://blog.naver.com/sayhowoo_/224459992380",
-          "date": "2026-11-13",
-          "source": "naver-blog",
-          "signal": "free"
-        },
-        {
-          "title": "삼전동 오마카세 도요스 디너｜5만원대 가성비, 콜키지 프리",
-          "url": "https://blog.naver.com/redhong53/224469192904",
-          "date": "2026-11-08",
-          "source": "naver-blog",
-          "signal": "free"
-        },
-        {
-          "title": "[도요스] 삼전- 가성비 오마카세 끝판왕!",
-          "url": "https://blog.naver.com/leemi941230/224451034926",
-          "date": "2026-10-28",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
-          "title": "20261015 송파 삼전동 도요스",
-          "url": "https://blog.naver.com/pkw8029/224449699052",
-          "date": "2026-10-22",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
-          "title": "<도요스> 잠실 삼전역 런치 가성비 오마카세  39,000",
-          "url": "https://blog.naver.com/alal7777/224446702780",
-          "date": "2026-10-19",
-          "source": "naver-blog",
-          "signal": "free"
-        }
-      ],
-      "photos": [],
-      "firstSeen": "2026-11-25",
-      "isSample": false,
-      "tags": [
-        "데이트"
       ],
       "menus": []
     },
@@ -5431,6 +5335,102 @@
         "주차",
         "단체",
         "뷰"
+      ],
+      "menus": []
+    },
+    {
+      "id": "k285123029",
+      "name": "도요스",
+      "region": "서울",
+      "area": "송파구 삼전동",
+      "food": "일식·이자카야",
+      "category": "일식 > 초밥,롤",
+      "priceFor2": null,
+      "address": "서울 송파구 삼전로12길 6",
+      "lat": 37.5063612456609,
+      "lng": 127.090649012201,
+      "phone": "",
+      "sources": [
+        {
+          "provider": "kakao",
+          "label": "카카오맵 장소",
+          "url": "http://place.map.kakao.com/285123029"
+        }
+      ],
+      "corkage": {
+        "status": "unknown",
+        "reviewSignal": "conditional",
+        "freeBottles": 1,
+        "drinkTypes": [
+          "와인",
+          "사케",
+          "소주·전통주",
+          "맥주"
+        ],
+        "extraFee": null,
+        "glassIce": null,
+        "minOrder": null,
+        "conditions": [],
+        "freeMentions": 28,
+        "paidMentions": 1,
+        "verifiedAt": null,
+        "verificationMethod": "review",
+        "reviewCheckedAt": "2026-12-20"
+      },
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-16",
+        "signals": []
+      },
+      "evidence": [
+        {
+          "title": "[삼전역 오마카세] 도요스 | 일요일에도 여는 5.8만 원 디너, 콜키지 ....",
+          "url": "https://blog.naver.com/kje20000/224488118944",
+          "date": "2026-11-23",
+          "source": "naver-blog",
+          "signal": "conditional"
+        },
+        {
+          "title": "[삼전] 가성비 최고중 한 곳의 엔트리 오마카세 \"도요스\"",
+          "url": "https://blog.naver.com/sayhowoo_/224459992380",
+          "date": "2026-11-13",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "삼전동 오마카세 도요스 디너｜5만원대 가성비, 콜키지 프리",
+          "url": "https://blog.naver.com/redhong53/224469192904",
+          "date": "2026-11-08",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "[도요스] 삼전- 가성비 오마카세 끝판왕!",
+          "url": "https://blog.naver.com/leemi941230/224451034926",
+          "date": "2026-10-28",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "20261015 송파 삼전동 도요스",
+          "url": "https://blog.naver.com/pkw8029/224449699052",
+          "date": "2026-10-22",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "<도요스> 잠실 삼전역 런치 가성비 오마카세  39,000",
+          "url": "https://blog.naver.com/alal7777/224446702780",
+          "date": "2026-10-19",
+          "source": "naver-blog",
+          "signal": "free"
+        }
+      ],
+      "photos": [],
+      "firstSeen": "2026-11-25",
+      "isSample": false,
+      "tags": [
+        "데이트"
       ],
       "menus": []
     },
@@ -9059,7 +9059,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       },
       "evidence": [
@@ -11531,100 +11531,6 @@
       "menus": []
     },
     {
-      "id": "k1247032398",
-      "name": "아루히 니와",
-      "region": "서울",
-      "area": "영등포구 여의도동",
-      "food": "일식·이자카야",
-      "category": "일식 > 초밥,롤",
-      "priceFor2": null,
-      "address": "서울 영등포구 여의나루로 42",
-      "lat": 37.5214694204797,
-      "lng": 126.924972958655,
-      "phone": "",
-      "sources": [
-        {
-          "provider": "kakao",
-          "label": "카카오맵 장소",
-          "url": "http://place.map.kakao.com/1247032398"
-        }
-      ],
-      "corkage": {
-        "status": "unknown",
-        "reviewSignal": "conditional",
-        "freeBottles": 1,
-        "drinkTypes": [
-          "와인",
-          "사케"
-        ],
-        "extraFee": null,
-        "glassIce": null,
-        "minOrder": null,
-        "conditions": [],
-        "freeMentions": 18,
-        "paidMentions": 0,
-        "verifiedAt": null,
-        "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-12"
-      },
-      "closure": {
-        "status": "ok",
-        "checkedAt": "2026-12-16",
-        "signals": []
-      },
-      "evidence": [
-        {
-          "title": "[여의도] 오마카세 맛집 아루히 니와 | 스시 오마카세 디너 후기 (가....",
-          "url": "https://blog.naver.com/qlalf0125/224507112550",
-          "date": "2026-12-07",
-          "source": "naver-blog",
-          "signal": "conditional"
-        },
-        {
-          "title": "[여의도] 여의도 오마카세 \"아루히 니와\" 내돈내산 후기｜캐치테이....",
-          "url": "https://blog.naver.com/ghee__07/224498776995",
-          "date": "2026-11-30",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
-          "title": "대한민국 금융가의 중심! 여의도 맛집 TOP 20 : 예약 전쟁 하이엔드부....",
-          "url": "https://blog.naver.com/jamsildaek_/224496990315",
-          "date": "2026-11-29",
-          "source": "naver-blog",
-          "signal": "free"
-        },
-        {
-          "title": "멀리서 찾아간 여의도 맛집 깡장양곱창 인생곱창 등극",
-          "url": "https://blog.naver.com/scclatte/224491752526",
-          "date": "2026-11-25",
-          "source": "naver-blog",
-          "signal": "mention"
-        },
-        {
-          "title": "여의도 아루히 니와 디너 2부 후기 : 좋은 의미로 미친 오마카세",
-          "url": "https://blog.naver.com/junjun_26/224489030415",
-          "date": "2026-11-23",
-          "source": "naver-blog",
-          "signal": "free"
-        },
-        {
-          "title": "여의도 아루히니와 후기 | 가성비 스시 오마카세, 예약부터 메뉴 사....",
-          "url": "https://blog.naver.com/dear_nana_/224483628337",
-          "date": "2026-11-19",
-          "source": "naver-blog",
-          "signal": "mention"
-        }
-      ],
-      "photos": [],
-      "firstSeen": "2026-11-25",
-      "isSample": false,
-      "tags": [
-        "데이트"
-      ],
-      "menus": []
-    },
-    {
       "id": "k1460260868",
       "name": "타닌",
       "region": "서울",
@@ -12239,7 +12145,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       },
       "evidence": [
@@ -12772,6 +12678,101 @@
         "데이트",
         "분위기",
         "주차"
+      ],
+      "menus": []
+    },
+    {
+      "id": "k1247032398",
+      "name": "아루히 니와",
+      "region": "서울",
+      "area": "영등포구 여의도동",
+      "food": "일식·이자카야",
+      "category": "일식 > 초밥,롤",
+      "priceFor2": null,
+      "address": "서울 영등포구 여의나루로 42",
+      "lat": 37.5214694204797,
+      "lng": 126.924972958655,
+      "phone": "",
+      "sources": [
+        {
+          "provider": "kakao",
+          "label": "카카오맵 장소",
+          "url": "http://place.map.kakao.com/1247032398"
+        }
+      ],
+      "corkage": {
+        "status": "unknown",
+        "reviewSignal": "conditional",
+        "freeBottles": 1,
+        "drinkTypes": [
+          "와인",
+          "사케"
+        ],
+        "extraFee": null,
+        "glassIce": null,
+        "minOrder": null,
+        "conditions": [],
+        "freeMentions": 16,
+        "paidMentions": 0,
+        "verifiedAt": null,
+        "verificationMethod": "review",
+        "reviewCheckedAt": "2026-12-20"
+      },
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-16",
+        "signals": []
+      },
+      "evidence": [
+        {
+          "title": "[서울 여의도] 여의도 맛집 스시 오마카세 아루히 니와 디너 1부 (내....",
+          "url": "https://blog.naver.com/kyeong22_/224519059789",
+          "date": "2026-12-17",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "2026 서울 크리스마스 데이트 맛집 BEST 5｜빠르게 예약해야하는 크리....",
+          "url": "https://blog.naver.com/minni_i/224518526759",
+          "date": "2026-12-16",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "[여의도] 오마카세 맛집 아루히 니와 | 스시 오마카세 디너 후기 (가....",
+          "url": "https://blog.naver.com/qlalf0125/224507112550",
+          "date": "2026-12-07",
+          "source": "naver-blog",
+          "signal": "conditional"
+        },
+        {
+          "title": "[여의도] 여의도 오마카세 \"아루히 니와\" 내돈내산 후기｜캐치테이....",
+          "url": "https://blog.naver.com/ghee__07/224498776995",
+          "date": "2026-11-30",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "대한민국 금융가의 중심! 여의도 맛집 TOP 20 : 예약 전쟁 하이엔드부....",
+          "url": "https://blog.naver.com/jamsildaek_/224496990315",
+          "date": "2026-11-29",
+          "source": "naver-blog",
+          "signal": "free"
+        },
+        {
+          "title": "멀리서 찾아간 여의도 맛집 깡장양곱창 인생곱창 등극",
+          "url": "https://blog.naver.com/scclatte/224491752526",
+          "date": "2026-11-25",
+          "source": "naver-blog",
+          "signal": "mention"
+        }
+      ],
+      "photos": [],
+      "firstSeen": "2026-11-25",
+      "isSample": false,
+      "tags": [
+        "데이트",
+        "뷰"
       ],
       "menus": []
     },
@@ -25541,7 +25542,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       },
       "evidence": [
@@ -26991,7 +26992,7 @@
         "paidMentions": 1,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-14"
+        "reviewCheckedAt": "2026-12-20"
       },
       "closure": {
         "status": "ok",
@@ -27732,7 +27733,7 @@
         "paidMentions": 11,
         "verifiedAt": null,
         "verificationMethod": "review",
-        "reviewCheckedAt": "2026-12-12"
+        "reviewCheckedAt": "2026-12-20"
       },
       "closure": {
         "status": "ok",
@@ -30895,7 +30896,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       },
       "evidence": [
@@ -31851,7 +31852,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       },
       "evidence": [
@@ -33550,7 +33551,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       },
       "evidence": [
@@ -38112,7 +38113,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       },
       "evidence": [
@@ -38705,6 +38706,81 @@
       "menus": []
     },
     {
+      "id": "k909188560",
+      "name": "타바키",
+      "region": "서울",
+      "area": "중구 을지로3가",
+      "food": "양식",
+      "category": "술집 > 와인바",
+      "priceFor2": null,
+      "address": "서울 중구 을지로 120-1",
+      "lat": 37.566141956843076,
+      "lng": 126.99130817549059,
+      "phone": "0502-5552-4149",
+      "sources": [
+        {
+          "provider": "kakao",
+          "label": "카카오맵 장소",
+          "url": "http://place.map.kakao.com/909188560"
+        }
+      ],
+      "corkage": {
+        "status": "unknown",
+        "reviewSignal": "paid",
+        "freeBottles": null,
+        "drinkTypes": [],
+        "extraFee": null,
+        "glassIce": null,
+        "minOrder": null,
+        "conditions": [],
+        "freeMentions": 1,
+        "paidMentions": 2,
+        "verifiedAt": null,
+        "verificationMethod": "review",
+        "reviewCheckedAt": "2026-12-20"
+      },
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-20",
+        "signals": []
+      },
+      "evidence": [
+        {
+          "title": "을지로 와인바 5곳｜잔꾸·공연·젤라또부터 외부음식 반입까지 (드....",
+          "url": "https://blog.naver.com/hope04012/224518890262",
+          "date": "2026-12-16",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "연말데이트 을지로 화랑 위스키바 육회 LA갈비 맛집",
+          "url": "https://blog.naver.com/wony_91/224466895125",
+          "date": "2026-11-09",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "[을지로 술집] 을지 만지카이 | 힙지로 이자카야 | 을지로3가역 하이....",
+          "url": "https://blog.naver.com/foodiezz/224107870773",
+          "date": "2025-12-13",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "작은 행복",
+          "url": "https://blog.naver.com/cecdoonge/223939872487",
+          "date": "2025-07-19",
+          "source": "naver-blog",
+          "signal": "free"
+        }
+      ],
+      "photos": [],
+      "firstSeen": "2026-12-09",
+      "isSample": false,
+      "tags": [],
+      "menus": []
+    },
+    {
       "id": "k910370750",
       "name": "루덴",
       "region": "서울",
@@ -38881,6 +38957,85 @@
           "date": "2025-03-04",
           "source": "naver-blog",
           "signal": "mention"
+        }
+      ],
+      "photos": [],
+      "firstSeen": "2026-11-25",
+      "isSample": false,
+      "tags": [
+        "단체"
+      ],
+      "menus": []
+    },
+    {
+      "id": "k983220877",
+      "name": "범수산",
+      "region": "서울",
+      "area": "강남구 역삼동",
+      "food": "회·해산물",
+      "category": "한식 > 해물,생선 > 회",
+      "priceFor2": null,
+      "address": "서울 강남구 강남대로84길 15",
+      "lat": 37.497003778854335,
+      "lng": 127.02983524237301,
+      "phone": "",
+      "sources": [
+        {
+          "provider": "kakao",
+          "label": "카카오맵 장소",
+          "url": "http://place.map.kakao.com/983220877"
+        }
+      ],
+      "corkage": {
+        "status": "unknown",
+        "reviewSignal": "paid",
+        "freeBottles": null,
+        "drinkTypes": [
+          "와인"
+        ],
+        "extraFee": null,
+        "glassIce": null,
+        "minOrder": null,
+        "conditions": [],
+        "freeMentions": 1,
+        "paidMentions": 2,
+        "verifiedAt": null,
+        "verificationMethod": "review",
+        "reviewCheckedAt": "2026-12-20"
+      },
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-20",
+        "signals": []
+      },
+      "evidence": [
+        {
+          "title": "[강남역 맛집] 2차로 딱 좋은 '범수산' 모둠회 3인 내돈내산 솔직 후....",
+          "url": "https://blog.naver.com/vely_daeun/224520738816",
+          "date": "2026-12-17",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "강남 방어 맛집,가성비 횟집 범수산｜두툼하고 고소한 방어회부터 ....",
+          "url": "https://blog.naver.com/h_zzi_h/224486188880",
+          "date": "2026-11-21",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "강남 대방어 맛집 자매수산 강남점 방문 전 체크리스트",
+          "url": "https://blog.naver.com/ckwndnjs0518/224478531392",
+          "date": "2026-11-16",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "[서울/강남] 겨울철 대방어 맛집 <범수산> | 횟집 | 모임장소 | 연말모....",
+          "url": "https://blog.naver.com/ggonyange97/223684247836",
+          "date": "2024-12-06",
+          "source": "naver-blog",
+          "signal": "free"
         }
       ],
       "photos": [],
@@ -43718,6 +43873,81 @@
         "주차",
         "단체"
       ],
+      "menus": []
+    },
+    {
+      "id": "k419646285",
+      "name": "키리모리",
+      "region": "성남",
+      "area": "분당구 야탑동",
+      "food": "일식·이자카야",
+      "category": "술집 > 일본식주점",
+      "priceFor2": null,
+      "address": "경기 성남시 분당구 벌말로 33",
+      "lat": 37.41102458866978,
+      "lng": 127.13785113697487,
+      "phone": "010-3990-9147",
+      "sources": [
+        {
+          "provider": "kakao",
+          "label": "카카오맵 장소",
+          "url": "http://place.map.kakao.com/419646285"
+        }
+      ],
+      "corkage": {
+        "status": "unknown",
+        "reviewSignal": "paid",
+        "freeBottles": null,
+        "drinkTypes": [],
+        "extraFee": null,
+        "glassIce": null,
+        "minOrder": null,
+        "conditions": [],
+        "freeMentions": 0,
+        "paidMentions": 2,
+        "verifiedAt": null,
+        "verificationMethod": "review",
+        "reviewCheckedAt": "2026-12-20"
+      },
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-20",
+        "signals": []
+      },
+      "evidence": [
+        {
+          "title": "[분당 정자] 키리모리 정자점 이자카야 후기 | 정자역 생새우",
+          "url": "https://blog.naver.com/kdayoung94/224397673895",
+          "date": "2026-09-01",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "[성남시 분당구/야탑 술집] 사시미&대방어 맛있는 야탑 이자카야, '....",
+          "url": "https://blog.naver.com/ryu191019/224255810596",
+          "date": "2026-04-19",
+          "source": "naver-blog",
+          "signal": "paid"
+        },
+        {
+          "title": "겨울 일상 ☃️",
+          "url": "https://blog.naver.com/wassupcrayola/224207248876",
+          "date": "2026-03-06",
+          "source": "naver-blog",
+          "signal": "mention"
+        },
+        {
+          "title": "야탑 이자카야 추천 '키리모리' 혼술, 데이트 맛집 내돈내산",
+          "url": "https://blog.naver.com/rlawl16/223912335274",
+          "date": "2025-06-26",
+          "source": "naver-blog",
+          "signal": "paid"
+        }
+      ],
+      "photos": [],
+      "firstSeen": "2026-11-25",
+      "isSample": false,
+      "tags": [],
       "menus": []
     },
     {
@@ -49086,7 +49316,7 @@
       },
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       },
       "evidence": [

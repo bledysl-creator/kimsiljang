@@ -660,7 +660,7 @@
         "y": "37.52079398220432"
       },
       "area": "여의도",
-      "hits": 27,
+      "hits": 26,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -989,7 +989,7 @@
       "verifiedAt": "2026-12-16",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       }
     },
@@ -1623,7 +1623,7 @@
         "y": "37.413491083075876"
       },
       "area": "야탑역",
-      "hits": 19,
+      "hits": 20,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -1678,7 +1678,7 @@
         "y": "37.370196223560214"
       },
       "area": "정자동",
-      "hits": 19,
+      "hits": 20,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -2096,7 +2096,7 @@
         "y": "37.25916006809132"
       },
       "area": "영통",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-30",
       "result": {
@@ -2176,7 +2176,7 @@
         "y": "37.2635652386993"
       },
       "area": "수원 인계동",
-      "hits": 17,
+      "hits": 18,
       "localHint": false,
       "firstSeen": "2026-11-28",
       "result": {
@@ -4092,7 +4092,7 @@
         "y": "37.5624418410252"
       },
       "area": "을지로",
-      "hits": 7,
+      "hits": 8,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -4697,7 +4697,7 @@
         "y": "37.546946347719306"
       },
       "area": "성수동",
-      "hits": 15,
+      "hits": 17,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -5087,7 +5087,7 @@
         "y": "37.3485647708257"
       },
       "area": "미금역",
-      "hits": 19,
+      "hits": 20,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -5684,7 +5684,7 @@
         "y": "37.5843396650249"
       },
       "area": "종로",
-      "hits": 4,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -7389,7 +7389,7 @@
         "y": "37.52482605288599"
       },
       "area": "신사동",
-      "hits": 6,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -8380,7 +8380,7 @@
         "y": "37.43245427371"
       },
       "area": "성남 모란",
-      "hits": 6,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -8635,7 +8635,7 @@
         "y": "37.553702008954"
       },
       "area": "합정",
-      "hits": 62,
+      "hits": 63,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -8985,7 +8985,7 @@
       "verifiedAt": "2026-12-06",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       }
     },
@@ -9659,7 +9659,7 @@
         "y": "37.39226645154301"
       },
       "area": "서판교",
-      "hits": 79,
+      "hits": 80,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -10087,7 +10087,7 @@
         "y": "37.49272256178499"
       },
       "area": "위례",
-      "hits": 5,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -10538,7 +10538,7 @@
         "y": "37.5641284848224"
       },
       "area": "을지로",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -10618,7 +10618,7 @@
         "y": "37.2643015895764"
       },
       "area": "수원 인계동",
-      "hits": 45,
+      "hits": 43,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -11068,7 +11068,7 @@
         "y": "37.5631447337716"
       },
       "area": "연남동",
-      "hits": 4,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -11144,7 +11144,7 @@
       "verifiedAt": "2026-12-19",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       }
     },
@@ -11792,7 +11792,7 @@
         "y": "37.361499790727315"
       },
       "area": "정자동",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -12067,7 +12067,7 @@
         "y": "37.40063561629145"
       },
       "area": "서판교",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -12182,7 +12182,7 @@
         "y": "37.54963988531409"
       },
       "area": "합정",
-      "hits": 11,
+      "hits": 10,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -12532,7 +12532,7 @@
         "y": "37.4006401214003"
       },
       "area": "서판교",
-      "hits": 2,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -12744,7 +12744,7 @@
         "y": "37.50290959337624"
       },
       "area": "강남역",
-      "hits": 5,
+      "hits": 6,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -13145,7 +13145,7 @@
         "y": "37.5648384452909"
       },
       "area": "을지로",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -13339,7 +13339,7 @@
         "y": "37.29173051222782"
       },
       "area": "광교",
-      "hits": 4,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -13662,7 +13662,7 @@
         "y": "37.5008533974432"
       },
       "area": "강남역",
-      "hits": 5,
+      "hits": 6,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -13811,7 +13811,7 @@
       "verifiedAt": "2026-12-16",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       }
     },
@@ -14592,7 +14592,7 @@
         "y": "37.441488484971075"
       },
       "area": "성남 신흥동",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -15049,7 +15049,7 @@
         "y": "37.43084757783676"
       },
       "area": "성남 모란",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -15256,7 +15256,7 @@
         "y": "37.2866072950197"
       },
       "area": "수원 인계동",
-      "hits": 17,
+      "hits": 15,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -15352,7 +15352,7 @@
         "y": "37.5337459557282"
       },
       "area": "이태원",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -15859,7 +15859,7 @@
         "y": "37.49373149270392"
       },
       "area": "강남역",
-      "hits": 5,
+      "hits": 6,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -16566,7 +16566,7 @@
         "y": "37.39676111233886"
       },
       "area": "판교역",
-      "hits": 12,
+      "hits": 13,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -16886,7 +16886,7 @@
         "y": "37.52033857670919"
       },
       "area": "여의도",
-      "hits": 8,
+      "hits": 6,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -17462,7 +17462,7 @@
         "y": "37.51884402036536"
       },
       "area": "신사동",
-      "hits": 13,
+      "hits": 11,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -18054,7 +18054,7 @@
         "y": "37.36133758694464"
       },
       "area": "정자동",
-      "hits": 6,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -18761,7 +18761,7 @@
         "y": "37.3695941114475"
       },
       "area": "정자동",
-      "hits": 15,
+      "hits": 14,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -18982,7 +18982,7 @@
         "y": "37.26532426518665"
       },
       "area": "수원 인계동",
-      "hits": 20,
+      "hits": 19,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -19139,7 +19139,7 @@
         "y": "37.38139839648758"
       },
       "area": "수내역",
-      "hits": 7,
+      "hits": 8,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -19400,7 +19400,7 @@
         "y": "37.268343858087185"
       },
       "area": "수원역",
-      "hits": 13,
+      "hits": 14,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -20592,7 +20592,7 @@
         "y": "37.577147601023654"
       },
       "area": "종로",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -20941,7 +20941,7 @@
         "y": "37.54620822065609"
       },
       "area": "성수동",
-      "hits": 5,
+      "hits": 7,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -21046,7 +21046,7 @@
         "address_name": "경기 성남시 분당구 정자동 159-1",
         "category_group_code": "FD6",
         "category_group_name": "음식점",
-        "category_name": "음식점 > 술집 > 일본식주점",
+        "category_name": "음식점 > 일식",
         "distance": "",
         "id": "197317277",
         "phone": "010-6580-3130",
@@ -21274,7 +21274,7 @@
         "y": "37.5511073786482"
       },
       "area": "합정",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -21391,7 +21391,7 @@
         "y": "37.2879512821945"
       },
       "area": "행궁동",
-      "hits": 2,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -21845,7 +21845,7 @@
         "y": "37.5457367343772"
       },
       "area": "합정",
-      "hits": 508,
+      "hits": 511,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -22100,7 +22100,7 @@
         "y": "37.36288651033269"
       },
       "area": "정자동",
-      "hits": 22,
+      "hits": 20,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -22487,7 +22487,7 @@
         "y": "37.5462037099842"
       },
       "area": "성수동",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -23186,7 +23186,7 @@
         "y": "37.51956207995369"
       },
       "area": "여의도",
-      "hits": 11,
+      "hits": 12,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -23305,7 +23305,7 @@
         "y": "37.5031495116794"
       },
       "area": "강남역",
-      "hits": 2,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -23530,7 +23530,7 @@
         "y": "37.5063612456609"
       },
       "area": "잠실",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -23548,11 +23548,11 @@
           "glassIce": null,
           "minOrder": null,
           "conditions": [],
-          "freeMentions": 30,
+          "freeMentions": 28,
           "paidMentions": 1,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-12-11"
+          "reviewCheckedAt": "2026-12-20"
         },
         "evidence": [
           {
@@ -23602,7 +23602,7 @@
           "데이트"
         ]
       },
-      "verifiedAt": "2026-12-11",
+      "verifiedAt": "2026-12-20",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-12-16",
@@ -23625,7 +23625,7 @@
         "y": "37.49888963573744"
       },
       "area": "강남역",
-      "hits": 3,
+      "hits": 4,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -24115,7 +24115,7 @@
         "y": "37.5608248747538"
       },
       "area": "연남동",
-      "hits": 105,
+      "hits": 100,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -24354,7 +24354,7 @@
         "y": "37.5620095537574"
       },
       "area": "연남동",
-      "hits": 15,
+      "hits": 13,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -25081,7 +25081,7 @@
         "y": "37.2634525524834"
       },
       "area": "수원 인계동",
-      "hits": 34,
+      "hits": 36,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -25282,7 +25282,7 @@
         "y": "37.5452132553594"
       },
       "area": "합정",
-      "hits": 72,
+      "hits": 69,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -25569,7 +25569,7 @@
         "y": "37.3903255775258"
       },
       "area": "서판교",
-      "hits": 38,
+      "hits": 37,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -25665,7 +25665,7 @@
         "y": "37.50817551663808"
       },
       "area": "잠실",
-      "hits": 2,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -25760,7 +25760,7 @@
         "y": "37.50628306964464"
       },
       "area": "잠실",
-      "hits": 6,
+      "hits": 7,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -26053,7 +26053,7 @@
         "y": "37.2652783195974"
       },
       "area": "수원 인계동",
-      "hits": 4,
+      "hits": 3,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -26612,7 +26612,7 @@
         "y": "37.4319943132009"
       },
       "area": "성남 모란",
-      "hits": 10,
+      "hits": 8,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -26789,9 +26789,63 @@
         "y": "37.41102458866978"
       },
       "area": "야탑역",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
-      "firstSeen": "2026-11-25"
+      "firstSeen": "2026-11-25",
+      "result": {
+        "corkage": {
+          "status": "unknown",
+          "reviewSignal": "paid",
+          "freeBottles": null,
+          "drinkTypes": [],
+          "extraFee": null,
+          "glassIce": null,
+          "minOrder": null,
+          "conditions": [],
+          "freeMentions": 0,
+          "paidMentions": 2,
+          "verifiedAt": null,
+          "verificationMethod": "review",
+          "reviewCheckedAt": "2026-12-20"
+        },
+        "evidence": [
+          {
+            "title": "[분당 정자] 키리모리 정자점 이자카야 후기 | 정자역 생새우",
+            "url": "https://blog.naver.com/kdayoung94/224397673895",
+            "date": "2026-09-01",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "[성남시 분당구/야탑 술집] 사시미&대방어 맛있는 야탑 이자카야, '....",
+            "url": "https://blog.naver.com/ryu191019/224255810596",
+            "date": "2026-04-19",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "겨울 일상 ☃️",
+            "url": "https://blog.naver.com/wassupcrayola/224207248876",
+            "date": "2026-03-06",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "야탑 이자카야 추천 '키리모리' 혼술, 데이트 맛집 내돈내산",
+            "url": "https://blog.naver.com/rlawl16/223912335274",
+            "date": "2025-06-26",
+            "source": "naver-blog",
+            "signal": "paid"
+          }
+        ],
+        "tags": []
+      },
+      "verifiedAt": "2026-12-20",
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-20",
+        "signals": []
+      }
     },
     "420840083": {
       "place": {
@@ -27484,7 +27538,7 @@
         "y": "37.2880596180177"
       },
       "area": "행궁동",
-      "hits": 4,
+      "hits": 7,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -27993,7 +28047,7 @@
         "y": "37.26493178700701"
       },
       "area": "수원 인계동",
-      "hits": 28,
+      "hits": 29,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -28518,7 +28572,7 @@
         "y": "37.3968924401068"
       },
       "area": "판교역",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -28890,7 +28944,7 @@
         "y": "37.3939264723571"
       },
       "area": "백현동",
-      "hits": 27,
+      "hits": 26,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -28995,7 +29049,7 @@
         "y": "37.5100877727915"
       },
       "area": "잠실",
-      "hits": 2,
+      "hits": 3,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -29511,7 +29565,7 @@
         "y": "37.547275538621"
       },
       "area": "합정",
-      "hits": 12,
+      "hits": 13,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -29909,7 +29963,7 @@
         "y": "37.2874278735946"
       },
       "area": "광교",
-      "hits": 4,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -30041,7 +30095,7 @@
         "y": "37.5647526597614"
       },
       "area": "을지로",
-      "hits": 9,
+      "hits": 8,
       "localHint": false,
       "firstSeen": "2026-12-09",
       "result": {
@@ -30249,7 +30303,7 @@
         "y": "37.43153822079149"
       },
       "area": "성남 모란",
-      "hits": 3,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -30507,7 +30561,7 @@
         "y": "37.246631770961"
       },
       "area": "영통",
-      "hits": 220,
+      "hits": 215,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -31286,7 +31340,7 @@
       "verifiedAt": "2026-12-16",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       }
     },
@@ -32267,7 +32321,7 @@
         "y": "37.5095972949274"
       },
       "area": "잠실",
-      "hits": 32,
+      "hits": 31,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -32361,7 +32415,7 @@
         "y": "37.2528533169481"
       },
       "area": "수원역",
-      "hits": 2,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-27",
       "result": {
@@ -32953,7 +33007,7 @@
         "y": "37.50996154823901"
       },
       "area": "잠실",
-      "hits": 1,
+      "hits": 0,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -33109,7 +33163,7 @@
         "y": "37.39766335927138"
       },
       "area": "판교역",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -33473,7 +33527,7 @@
         "y": "37.5627643609735"
       },
       "area": "연남동",
-      "hits": 18,
+      "hits": 20,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -33727,7 +33781,7 @@
         "y": "37.55965967920263"
       },
       "area": "합정",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -33892,7 +33946,7 @@
         "y": "37.5696563184524"
       },
       "area": "종로",
-      "hits": 49,
+      "hits": 48,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -34261,7 +34315,7 @@
       "verifiedAt": "2026-12-11",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       }
     },
@@ -35236,7 +35290,7 @@
         "y": "37.5287226823542"
       },
       "area": "이태원",
-      "hits": 9,
+      "hits": 7,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -35469,7 +35523,7 @@
         "y": "37.5350512583555"
       },
       "area": "이태원",
-      "hits": 3,
+      "hits": 4,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -36261,7 +36315,7 @@
         "y": "37.532921366747296"
       },
       "area": "이태원",
-      "hits": 3,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-12-09",
       "result": {
@@ -36473,7 +36527,7 @@
         "y": "37.49820458397177"
       },
       "area": "강남역",
-      "hits": 2,
+      "hits": 3,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -36817,7 +36871,7 @@
         "y": "37.5336877937021"
       },
       "area": "이태원",
-      "hits": 6,
+      "hits": 8,
       "localHint": true,
       "firstSeen": "2026-11-28",
       "result": {
@@ -36925,7 +36979,7 @@
         "y": "37.4121779470217"
       },
       "area": "야탑역",
-      "hits": 6,
+      "hits": 7,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -37413,7 +37467,7 @@
         "y": "37.4643987960344"
       },
       "area": "위례",
-      "hits": 2,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-12-11",
       "result": {
@@ -37740,7 +37794,7 @@
         "y": "37.5345680737999"
       },
       "area": "이태원",
-      "hits": 4,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -38578,7 +38632,7 @@
       "verifiedAt": "2026-12-19",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       }
     },
@@ -38678,7 +38732,7 @@
         "y": "37.4108900371308"
       },
       "area": "야탑역",
-      "hits": 26,
+      "hits": 27,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -39676,7 +39730,7 @@
         "y": "37.2981173102251"
       },
       "area": "광교",
-      "hits": 2,
+      "hits": 3,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -39716,7 +39770,7 @@
         "y": "37.5148600480394"
       },
       "area": "잠실",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -40053,7 +40107,7 @@
         "y": "37.5687302723121"
       },
       "area": "종로",
-      "hits": 107,
+      "hits": 109,
       "localHint": false,
       "firstSeen": "2026-12-07",
       "result": {
@@ -40146,7 +40200,7 @@
         "y": "37.5613510570221"
       },
       "area": "연남동",
-      "hits": 14,
+      "hits": 13,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -40716,7 +40770,7 @@
       "verifiedAt": "2026-12-19",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       }
     },
@@ -41060,9 +41114,63 @@
         "y": "37.566141956843076"
       },
       "area": "을지로",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
-      "firstSeen": "2026-12-09"
+      "firstSeen": "2026-12-09",
+      "result": {
+        "corkage": {
+          "status": "unknown",
+          "reviewSignal": "paid",
+          "freeBottles": null,
+          "drinkTypes": [],
+          "extraFee": null,
+          "glassIce": null,
+          "minOrder": null,
+          "conditions": [],
+          "freeMentions": 1,
+          "paidMentions": 2,
+          "verifiedAt": null,
+          "verificationMethod": "review",
+          "reviewCheckedAt": "2026-12-20"
+        },
+        "evidence": [
+          {
+            "title": "을지로 와인바 5곳｜잔꾸·공연·젤라또부터 외부음식 반입까지 (드....",
+            "url": "https://blog.naver.com/hope04012/224518890262",
+            "date": "2026-12-16",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "연말데이트 을지로 화랑 위스키바 육회 LA갈비 맛집",
+            "url": "https://blog.naver.com/wony_91/224466895125",
+            "date": "2026-11-09",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "[을지로 술집] 을지 만지카이 | 힙지로 이자카야 | 을지로3가역 하이....",
+            "url": "https://blog.naver.com/foodiezz/224107870773",
+            "date": "2025-12-13",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "작은 행복",
+            "url": "https://blog.naver.com/cecdoonge/223939872487",
+            "date": "2025-07-19",
+            "source": "naver-blog",
+            "signal": "free"
+          }
+        ],
+        "tags": []
+      },
+      "verifiedAt": "2026-12-20",
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-20",
+        "signals": []
+      }
     },
     "910370750": {
       "place": {
@@ -41173,7 +41281,7 @@
         "y": "37.362127150821806"
       },
       "area": "정자동",
-      "hits": 6,
+      "hits": 7,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -43050,7 +43158,7 @@
         "y": "37.56508501332811"
       },
       "area": "을지로",
-      "hits": 2,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -43090,7 +43198,7 @@
         "y": "37.39584411547252"
       },
       "area": "판교역",
-      "hits": 27,
+      "hits": 26,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -43709,7 +43817,7 @@
         "y": "37.52060160187987"
       },
       "area": "신사동",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -43905,7 +44013,7 @@
         "y": "37.432035043647"
       },
       "area": "성남 모란",
-      "hits": 2,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -44020,9 +44128,67 @@
         "y": "37.497003778854335"
       },
       "area": "강남역",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
-      "firstSeen": "2026-11-25"
+      "firstSeen": "2026-11-25",
+      "result": {
+        "corkage": {
+          "status": "unknown",
+          "reviewSignal": "paid",
+          "freeBottles": null,
+          "drinkTypes": [
+            "와인"
+          ],
+          "extraFee": null,
+          "glassIce": null,
+          "minOrder": null,
+          "conditions": [],
+          "freeMentions": 1,
+          "paidMentions": 2,
+          "verifiedAt": null,
+          "verificationMethod": "review",
+          "reviewCheckedAt": "2026-12-20"
+        },
+        "evidence": [
+          {
+            "title": "[강남역 맛집] 2차로 딱 좋은 '범수산' 모둠회 3인 내돈내산 솔직 후....",
+            "url": "https://blog.naver.com/vely_daeun/224520738816",
+            "date": "2026-12-17",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "강남 방어 맛집,가성비 횟집 범수산｜두툼하고 고소한 방어회부터 ....",
+            "url": "https://blog.naver.com/h_zzi_h/224486188880",
+            "date": "2026-11-21",
+            "source": "naver-blog",
+            "signal": "paid"
+          },
+          {
+            "title": "강남 대방어 맛집 자매수산 강남점 방문 전 체크리스트",
+            "url": "https://blog.naver.com/ckwndnjs0518/224478531392",
+            "date": "2026-11-16",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
+          {
+            "title": "[서울/강남] 겨울철 대방어 맛집 <범수산> | 횟집 | 모임장소 | 연말모....",
+            "url": "https://blog.naver.com/ggonyange97/223684247836",
+            "date": "2024-12-06",
+            "source": "naver-blog",
+            "signal": "free"
+          }
+        ],
+        "tags": [
+          "단체"
+        ]
+      },
+      "verifiedAt": "2026-12-20",
+      "closure": {
+        "status": "ok",
+        "checkedAt": "2026-12-20",
+        "signals": []
+      }
     },
     "984317343": {
       "place": {
@@ -44040,7 +44206,7 @@
         "y": "37.569050818571924"
       },
       "area": "종로",
-      "hits": 24,
+      "hits": 25,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -44493,7 +44659,7 @@
         "y": "37.5210146876137"
       },
       "area": "여의도",
-      "hits": 42,
+      "hits": 40,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -44629,7 +44795,7 @@
         "y": "37.53389457108076"
       },
       "area": "이태원",
-      "hits": 3,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -44845,7 +45011,7 @@
         "y": "37.533690753258895"
       },
       "area": "이태원",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -44865,7 +45031,7 @@
           "paidMentions": 1,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-12-14"
+          "reviewCheckedAt": "2026-12-20"
         },
         "evidence": [
           {
@@ -44917,7 +45083,7 @@
           "뷰"
         ]
       },
-      "verifiedAt": "2026-12-14",
+      "verifiedAt": "2026-12-20",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-12-14",
@@ -44940,7 +45106,7 @@
         "y": "37.362976741865445"
       },
       "area": "정자동",
-      "hits": 9,
+      "hits": 10,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -45910,7 +46076,7 @@
         "y": "37.494799318551806"
       },
       "area": "강남역",
-      "hits": 8,
+      "hits": 7,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -46026,7 +46192,7 @@
         "y": "37.2738488201009"
       },
       "area": "영통",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-12-03",
       "result": {
@@ -46730,7 +46896,7 @@
         "y": "37.265846800889484"
       },
       "area": "수원 인계동",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -46833,7 +46999,7 @@
         "y": "37.3674430251033"
       },
       "area": "정자동",
-      "hits": 2,
+      "hits": 4,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -47259,7 +47425,7 @@
         "y": "37.5217335338098"
       },
       "area": "여의도",
-      "hits": 5,
+      "hits": 6,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -47529,7 +47695,7 @@
         "y": "37.39672840992085"
       },
       "area": "판교역",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -47657,7 +47823,7 @@
         "y": "37.2668183759323"
       },
       "area": "수원 인계동",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -48365,7 +48531,7 @@
         "y": "37.5221805954256"
       },
       "area": "여의도",
-      "hits": 29,
+      "hits": 31,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -48515,7 +48681,7 @@
         "y": "37.56596966385337"
       },
       "area": "을지로",
-      "hits": 1,
+      "hits": 0,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -48749,7 +48915,7 @@
         "y": "37.5339880616183"
       },
       "area": "이태원",
-      "hits": 8,
+      "hits": 7,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -50711,7 +50877,7 @@
         "y": "37.5615401788009"
       },
       "area": "연남동",
-      "hits": 13,
+      "hits": 14,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -50892,7 +51058,7 @@
         "y": "37.265566936031"
       },
       "area": "수원 인계동",
-      "hits": 20,
+      "hits": 21,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -51238,7 +51404,7 @@
         "y": "37.299359572607884"
       },
       "area": "광교",
-      "hits": 23,
+      "hits": 20,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -51434,7 +51600,7 @@
         "y": "37.5248395668752"
       },
       "area": "여의도",
-      "hits": 4,
+      "hits": 7,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -51667,7 +51833,7 @@
         "y": "37.5214694204797"
       },
       "area": "여의도",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -51683,13 +51849,27 @@
           "glassIce": null,
           "minOrder": null,
           "conditions": [],
-          "freeMentions": 18,
+          "freeMentions": 16,
           "paidMentions": 0,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-12-12"
+          "reviewCheckedAt": "2026-12-20"
         },
         "evidence": [
+          {
+            "title": "[서울 여의도] 여의도 맛집 스시 오마카세 아루히 니와 디너 1부 (내....",
+            "url": "https://blog.naver.com/kyeong22_/224519059789",
+            "date": "2026-12-17",
+            "source": "naver-blog",
+            "signal": "free"
+          },
+          {
+            "title": "2026 서울 크리스마스 데이트 맛집 BEST 5｜빠르게 예약해야하는 크리....",
+            "url": "https://blog.naver.com/minni_i/224518526759",
+            "date": "2026-12-16",
+            "source": "naver-blog",
+            "signal": "mention"
+          },
           {
             "title": "[여의도] 오마카세 맛집 아루히 니와 | 스시 오마카세 디너 후기 (가....",
             "url": "https://blog.naver.com/qlalf0125/224507112550",
@@ -51717,27 +51897,14 @@
             "date": "2026-11-25",
             "source": "naver-blog",
             "signal": "mention"
-          },
-          {
-            "title": "여의도 아루히 니와 디너 2부 후기 : 좋은 의미로 미친 오마카세",
-            "url": "https://blog.naver.com/junjun_26/224489030415",
-            "date": "2026-11-23",
-            "source": "naver-blog",
-            "signal": "free"
-          },
-          {
-            "title": "여의도 아루히니와 후기 | 가성비 스시 오마카세, 예약부터 메뉴 사....",
-            "url": "https://blog.naver.com/dear_nana_/224483628337",
-            "date": "2026-11-19",
-            "source": "naver-blog",
-            "signal": "mention"
           }
         ],
         "tags": [
-          "데이트"
+          "데이트",
+          "뷰"
         ]
       },
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-20",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-12-16",
@@ -52695,7 +52862,7 @@
         "y": "37.2645161980618"
       },
       "area": "수원 인계동",
-      "hits": 27,
+      "hits": 29,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -53322,7 +53489,7 @@
         "y": "37.5391523313481"
       },
       "area": "이태원",
-      "hits": 4,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -53391,7 +53558,7 @@
         "y": "37.3850644432538"
       },
       "area": "정자동",
-      "hits": 48,
+      "hits": 46,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -53546,7 +53713,7 @@
         "y": "37.2960009783831"
       },
       "area": "광교",
-      "hits": 7,
+      "hits": 6,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -53797,7 +53964,7 @@
         "y": "37.387685864038005"
       },
       "area": "서현역",
-      "hits": 6,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -54017,7 +54184,7 @@
         "y": "37.5278550756911"
       },
       "area": "성수동",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -55107,7 +55274,7 @@
         "y": "37.369953031883966"
       },
       "area": "정자동",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -56324,7 +56491,7 @@
         "y": "37.3770482351715"
       },
       "area": "수내역",
-      "hits": 35,
+      "hits": 36,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -56554,7 +56721,7 @@
         "y": "37.5596614249243"
       },
       "area": "연남동",
-      "hits": 12,
+      "hits": 9,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -56728,7 +56895,7 @@
         "y": "37.5448359400461"
       },
       "area": "성수동",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -56883,7 +57050,7 @@
         "y": "37.39413578931001"
       },
       "area": "판교역",
-      "hits": 27,
+      "hits": 24,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -57206,7 +57373,7 @@
         "y": "37.51955095956025"
       },
       "area": "여의도",
-      "hits": 2,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -57463,7 +57630,7 @@
         "y": "37.39433152240114"
       },
       "area": "백현동",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -57997,7 +58164,7 @@
         "y": "37.4678567670341"
       },
       "area": "위례",
-      "hits": 23,
+      "hits": 24,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -58949,7 +59116,7 @@
         "y": "37.5103363825724"
       },
       "area": "잠실",
-      "hits": 12,
+      "hits": 14,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -59061,7 +59228,7 @@
         "y": "37.4952559571223"
       },
       "area": "강남역",
-      "hits": 27,
+      "hits": 26,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -59311,7 +59478,7 @@
         "y": "37.5238601476218"
       },
       "area": "여의도",
-      "hits": 4,
+      "hits": 3,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -59449,7 +59616,7 @@
         "y": "37.300729104204436"
       },
       "area": "광교",
-      "hits": 11,
+      "hits": 9,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -59857,7 +60024,7 @@
         "y": "37.51956626403234"
       },
       "area": "신사동",
-      "hits": 64,
+      "hits": 69,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -59953,7 +60120,7 @@
         "y": "37.3845713462609"
       },
       "area": "정자동",
-      "hits": 53,
+      "hits": 50,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -60049,7 +60216,7 @@
         "y": "37.2842842378417"
       },
       "area": "행궁동",
-      "hits": 6,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -60504,7 +60671,7 @@
         "y": "37.47446611897799"
       },
       "area": "위례",
-      "hits": 12,
+      "hits": 13,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -61701,7 +61868,7 @@
         "y": "37.294525354282"
       },
       "area": "광교",
-      "hits": 3,
+      "hits": 4,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -61898,7 +62065,7 @@
         "y": "37.350803905701206"
       },
       "area": "미금역",
-      "hits": 7,
+      "hits": 8,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -62900,7 +63067,7 @@
         "y": "37.520132900809"
       },
       "area": "여의도",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -63236,7 +63403,7 @@
         "y": "37.5629187302678"
       },
       "area": "연남동",
-      "hits": 12,
+      "hits": 14,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -63329,7 +63496,7 @@
         "y": "37.43200405972854"
       },
       "area": "성남 모란",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -63559,7 +63726,7 @@
         "y": "37.5708446679787"
       },
       "area": "을지로",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -64578,7 +64745,7 @@
         "y": "37.5694335334678"
       },
       "area": "종로",
-      "hits": 5,
+      "hits": 6,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -64692,7 +64859,7 @@
         "y": "37.58163841001358"
       },
       "area": "종로",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -65089,7 +65256,7 @@
         "y": "37.4819908924215"
       },
       "area": "위례",
-      "hits": 10,
+      "hits": 9,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -65184,7 +65351,7 @@
         "y": "37.41709581929725"
       },
       "area": "야탑역",
-      "hits": 3,
+      "hits": 5,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -65570,7 +65737,7 @@
         "y": "37.5103990004295"
       },
       "area": "잠실",
-      "hits": 10,
+      "hits": 8,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -66835,7 +67002,7 @@
         "y": "37.5286949246729"
       },
       "area": "여의도",
-      "hits": 17,
+      "hits": 18,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -66953,7 +67120,7 @@
         "y": "37.412444717242664"
       },
       "area": "야탑역",
-      "hits": 1,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -67050,7 +67217,7 @@
         "y": "37.28340892007238"
       },
       "area": "광교",
-      "hits": 3,
+      "hits": 2,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -67391,7 +67558,7 @@
         "y": "37.5110800927465"
       },
       "area": "잠실",
-      "hits": 13,
+      "hits": 14,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -67584,7 +67751,7 @@
         "y": "37.3975107617368"
       },
       "area": "판교역",
-      "hits": 72,
+      "hits": 73,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -67699,7 +67866,7 @@
         "y": "37.2786283307857"
       },
       "area": "행궁동",
-      "hits": 895,
+      "hits": 898,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -67838,7 +68005,7 @@
         "y": "37.395223541099234"
       },
       "area": "판교역",
-      "hits": 11,
+      "hits": 9,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -67953,7 +68120,7 @@
         "y": "37.522621052007345"
       },
       "area": "신사동",
-      "hits": 4,
+      "hits": 3,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -68945,7 +69112,7 @@
         "y": "37.5197643484247"
       },
       "area": "여의도",
-      "hits": 11,
+      "hits": 9,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -69399,7 +69566,7 @@
         "y": "37.4335827895432"
       },
       "area": "성남 신흥동",
-      "hits": 74,
+      "hits": 73,
       "localHint": false,
       "firstSeen": "2026-12-10",
       "result": {
@@ -69829,7 +69996,7 @@
         "y": "37.5417127505397"
       },
       "area": "이태원",
-      "hits": 78,
+      "hits": 80,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -70745,7 +70912,7 @@
         "y": "37.5005001161066"
       },
       "area": "강남역",
-      "hits": 1,
+      "hits": 0,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -71346,7 +71513,7 @@
         "y": "37.53344761805766"
       },
       "area": "이태원",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -71367,7 +71534,7 @@
           "paidMentions": 11,
           "verifiedAt": null,
           "verificationMethod": "review",
-          "reviewCheckedAt": "2026-12-12"
+          "reviewCheckedAt": "2026-12-20"
         },
         "evidence": [
           {
@@ -71421,7 +71588,7 @@
           "뷰"
         ]
       },
-      "verifiedAt": "2026-12-12",
+      "verifiedAt": "2026-12-20",
       "closure": {
         "status": "ok",
         "checkedAt": "2026-12-16",
@@ -71444,7 +71611,7 @@
         "y": "37.54968708204191"
       },
       "area": "합정",
-      "hits": 5,
+      "hits": 3,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -72390,7 +72557,7 @@
         "y": "37.56355883722992"
       },
       "area": "을지로",
-      "hits": 2,
+      "hits": 3,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -72905,7 +73072,7 @@
         "y": "37.4129975576353"
       },
       "area": "야탑역",
-      "hits": 4,
+      "hits": 3,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -74916,7 +75083,7 @@
         "y": "37.500616437138"
       },
       "area": "강남역",
-      "hits": 6,
+      "hits": 5,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -75091,7 +75258,7 @@
         "y": "37.56535265306987"
       },
       "area": "을지로",
-      "hits": 0,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -75430,7 +75597,7 @@
         "y": "37.50092437222819"
       },
       "area": "강남역",
-      "hits": 4,
+      "hits": 3,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -75652,7 +75819,7 @@
         "y": "37.52201674100554"
       },
       "area": "여의도",
-      "hits": 4,
+      "hits": 5,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -75732,7 +75899,7 @@
       "verifiedAt": "2026-12-19",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       }
     },
@@ -76840,7 +77007,7 @@
         "y": "37.5469768805097"
       },
       "area": "성수동",
-      "hits": 19,
+      "hits": 18,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -77283,7 +77450,7 @@
         "y": "37.27466240519368"
       },
       "area": "광교",
-      "hits": 23,
+      "hits": 26,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -77522,7 +77689,7 @@
         "y": "37.51825154241591"
       },
       "area": "신사동",
-      "hits": 1,
+      "hits": 2,
       "localHint": true,
       "firstSeen": "2026-11-25",
       "result": {
@@ -77769,7 +77936,7 @@
         "y": "37.517432972703205"
       },
       "area": "잠실",
-      "hits": 2,
+      "hits": 3,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -78034,7 +78201,7 @@
         "y": "37.5658202486879"
       },
       "area": "을지로",
-      "hits": 2,
+      "hits": 1,
       "localHint": false,
       "firstSeen": "2026-12-09",
       "result": {
@@ -79162,7 +79329,7 @@
         "y": "37.5256436245377"
       },
       "area": "신사동",
-      "hits": 3,
+      "hits": 2,
       "localHint": false,
       "firstSeen": "2026-11-25",
       "result": {
@@ -79531,7 +79698,7 @@
       "verifiedAt": "2026-12-19",
       "closure": {
         "status": "ok",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-20",
         "signals": []
       }
     }
